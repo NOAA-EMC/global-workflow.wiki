@@ -1,5 +1,3 @@
-# Global Workflow - FV3GFS
-
 **Current version in HEAD of repo: pre-GFSv16 ("develop" branch no longer reproduces production GFSv15, the "operations" branch does still reproduce GFSv15.2.5)**
 
 Join the glopara listserv to get updates on the global-workflow and FV3GFS:
