@@ -1,3 +1,5 @@
+# Component relationships
+
 The FV3GFS is a combination of several modeling components working together to prepare, analyze, produce, and post-process forecast data.
 
 The major components of the system are:
@@ -13,6 +15,8 @@ The FV3GFS workflow repository (‘global-workflow’) contains the workflow lay
 The diagram below provides a depiction of how the various components of the system connect to work together via their respective repositories. The FV3GFS sub-modules are obtained by running the checkout script found under the /sorc folder.
 
 Additional utilities, codes, and scripts used by the system also reside in the workflow repo.
+
+# Component repositories
 
 Components checked out via sorc/checkout.sh:
 
@@ -37,3 +41,13 @@ Many components have moved to GitHub as part of EMC's transition to publicly fac
 
 Gaining access to non-GitHub repositories:
 * ProdGSI: contact Mark Potts (mark.potts@noaa.gov) or gsi-help@ucar.edu for access
+
+# External dependencies
+
+All NCEP codes are built using NCEP libraries known as "NCEPLIBS". These libraries are available on supported platforms in the following locations:
+
+* Tide/Gyre: /nceplibs/NCEPLIBS/modulefiles
+* Luna/Surge: /gpfs/hps/usrx/local/nceplibs/NCEPLIBS/modulefiles
+* Mars/Venus: /usrx/local/nceplibs/dev/NCEPLIBS/modulefiles
+* Theia: /scratch3/NCEPDEV/nwprod/NCEPLIBS/modulefiles
+* Hera: /scratch2/NCEPDEV/nwprod/NCEPLIBS/modulefiles
