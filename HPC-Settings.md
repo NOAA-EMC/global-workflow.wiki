@@ -1,0 +1,36 @@
+This section discusses HPC environmental settings recommended for successful runs of the FV3GFS.
+
+## WCOSS-Cray Git settings
+
+On the WCOSS-Cray machines (Surge and Luna) make sure to use Git v2.18.0:
+
+`module load git/2.18.0`
+
+Also, for proper display of Git command output (e.g. git branch and git diff) type the following once on both machines:
+
+`git config --global core.pager 'less -FRX'`
+
+## Hera settings
+
+Stacksize to avoid UPP/EMC_post hang
+
+The UPP on Hera needs an unlimited stacksize. If your post jobs hang check the following setting is in your appropriate .*rc file:
+
+csh:
+
+`limit stacksize unlimited`
+
+sh/bash/ksh:
+
+`ulimit -S -s unlimited`
+
+## Forecast hangs due to issue with ssh-keys
+
+Did you generate your ssh-keys with a passphrase? If so, remake them without one. To test this try ssh-ing to a different login node; you should be able to without being prompted for your passphrase.
+
+Is your public key in the authorized_keys file? If not, add it:
+
+`cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys`
+
+See [page 2 of this document](https://docs.google.com/document/d/1zYCHRYoWnpYZoPatsz-uEce-_e8DoqsK9HIE3o7nvXE/edit?ts=5a00a62c)
+ for more details (particularly step 5).
