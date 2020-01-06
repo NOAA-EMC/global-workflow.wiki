@@ -265,14 +265,14 @@ Recent pre-implementation parallel series was for GFS v15 (Q2FY19):
     * ../$GDATE/enkf.gdas_restartb_grp##.tar (where ## is 01 through 08)
 * **Where do I put the warm-start initial conditions?** Extraction should occur right inside your COMROT. You may need to rename the enkf folder (enkf.gdas.$PDY -> enkfgdas.$PDY).
 
-| Time Period | Parallel Name | Archive Location on HPSS |
-| ------------|:--------------|-------------------------:|
-| Real-time (05/25/2018 ~ 06/12/2019) | prfv3rt1 | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_C/Q2FY19/prfv3rt1 |
-| 2017/2018 Winter/Spring (11/25/2017 ~ 05/31/2018) | fv3q2fy19retro1 | /NCEPDEV/emc-global/5year/Fanglin.Yang/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro1 |
-| 2017 Summer/Fall Part 1 (05/25//2017 ~ 08/31/2017) | fv3q2fy19retro2 | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_C/Q2FY19/fv3q2fy19retro2 |
-| 2017 Summer/Fall Part 2 (08/02//2017 ~ 11/30/2017) | fv3q2fy19retro2 | /NCEPDEV/emc-global/5year/Fanglin.Yang/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro2 |
-| 2016/2017 Winter/Spring (11/25/2016 ~ 05/31/2017) | fv3q2fy19retro3 | /NCEPDEV/emc-global/5year/Fanglin.Yang/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro3 |
-| 2016 Summer/Fall Part 1 (5/22/2016 ~ 08/25/2016) | fv3q2fy19retro4 | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_C/Q2FY19/fv3q2fy19retro4 |
-| 2016 Summer/Fall Part 2 (08/17//2016 ~ 11/30/2016) | fv3q2fy19retro4 | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro4 |
-| 2015/2016 Winter/Spring (11/25/2015 ~ 05/31/2016) | fv3q2fy19retro5 | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro5 |
-| 2015 Summer/Fall (5/03/2015 ~ 11/30/2015) | fv3q2fy19retro6 | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro6|
+| Time Period | Parallel Name | Archive Location on HPSS<br>(/NCEPDEV/emc-global/5year/...) |
+| :----------:|:-------------:|:-------------------:|
+| Real-time<br>(05/25/2018 ~ 06/12/2019) | prfv3rt1 | .../emc.glopara/WCOSS_C/Q2FY19/prfv3rt1 |
+| 2017/2018 Winter/Spring<br>(11/25/2017 ~ 05/31/2018) | fv3q2fy19retro1 | .../Fanglin.Yang/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro1 |
+| 2017 Summer/Fall Part 1<br>(05/25//2017 ~ 08/31/2017) | fv3q2fy19retro2 | .../emc.glopara/WCOSS_C/Q2FY19/fv3q2fy19retro2 |
+| 2017 Summer/Fall Part 2<br>(08/02//2017 ~ 11/30/2017) | fv3q2fy19retro2 | .../Fanglin.Yang/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro2 |
+| 2016/2017 Winter/Spring<br>(11/25/2016 ~ 05/31/2017) | fv3q2fy19retro3 | .../Fanglin.Yang/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro3 |
+| 2016 Summer/Fall Part 1<br>(5/22/2016 ~ 08/25/2016) | fv3q2fy19retro4 | .../emc.glopara/WCOSS_C/Q2FY19/fv3q2fy19retro4 |
+| 2016 Summer/Fall Part 2<br>(08/17//2016 ~ 11/30/2016) | fv3q2fy19retro4 | .../emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro4 |
+| 2015/2016 Winter/Spring<br>(11/25/2015 ~ 05/31/2016) | fv3q2fy19retro5 | .../emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro5 |
+| 2015 Summer/Fall<br>(5/03/2015 ~ 11/30/2015) | fv3q2fy19retro6 | .../emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro6|
