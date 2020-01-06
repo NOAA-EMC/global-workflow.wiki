@@ -44,10 +44,29 @@ Gaining access to non-GitHub repositories:
 
 # External dependencies
 
+## Libraries
+
 All NCEP codes are built using NCEP libraries known as "NCEPLIBS". These libraries are available on supported platforms in the following locations:
 
 * Tide/Gyre: /nceplibs/NCEPLIBS/modulefiles
 * Luna/Surge: /gpfs/hps/usrx/local/nceplibs/NCEPLIBS/modulefiles
 * Mars/Venus: /usrx/local/nceplibs/dev/NCEPLIBS/modulefiles
-* Theia: /scratch3/NCEPDEV/nwprod/NCEPLIBS/modulefiles
 * Hera: /scratch2/NCEPDEV/nwprod/NCEPLIBS/modulefiles
+
+## Observation data (OBSPROC/prep)
+
+### Data
+
+Observation data, also known as dump data, is prepared in production and then archived in a global dump archive (GDA) for use by users when running cycled experiment. The GDA ($DMPDIR) is available on supported platforms and the workflow system knows where to find the data.
+
+* WCOSS (all partitions): /gpfs/dell3/emc/global/dump
+* Hera: /scratch1/NCEPDEV/global/glopara/dump
+
+### Data processing
+
+Upstream of the FV3GFS is the collection, quality control, and packaging of observed weather. The handling of that data is done by the OBSPROC group codes and scripts. The FV3GFS uses two code/script packages from OBSPROC to run it's prep step to prepare observation data for use by the analysis system:
+
+1) obsproc_prep
+2) obsproc_global
+
+Both package versions and locations on support platforms are set in the FV3GFS system configs.
