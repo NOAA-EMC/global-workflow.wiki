@@ -457,7 +457,7 @@ You'll now have a "logs" folder in both your COMROT and EXPDIR. The EXPDIR log f
 
 ## Set up your experiment cron
 
-### HPCs with access to directly edit your crontab files (WCOSS-Cray, Theia, Hera, Jet)
+### HPCs with access to directly edit your crontab files (WCOSS-Cray, Hera, Jet)
 
 `
 crontab -e
