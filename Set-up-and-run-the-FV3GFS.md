@@ -136,7 +136,9 @@ Most users will initiate their experiments with cold start ICs unless running hi
 
 ## Cold starts
 
-If you need to prepare ICs for cycling or free-forecasts, then you can run the following script which will pull GFS-GSM output off HPSS to convert to FV3 ICs (Note: this script is currently only one-way, GFS->FV3, and does not do FV3<->FV3 resolution change conversions). FV3<->FV3 conversion can be done with new global_chgres code (chgres_cube) soon to be available from UFS_UTILS.
+### Inputs from GFSv14 (GFS-GSM)
+
+If you need to prepare ICs for cycling or free-forecasts, then you can run the following script which will pull GFS-GSM output off HPSS to convert to FV3 ICs (Note: this script is currently only one-way, GFS->FV3, and does not do FV3<->FV3 resolution change conversions). FV3<->FV3 conversion can be done with new global_chgres code (chgres_cube) available from UFS_UTILS. See the next section for FV3<->FV3 conversions.
 
 `sorc/ufs_utils.fd/ush/fv3gfs_chgres.sh`
 
@@ -163,6 +165,49 @@ WCOSS-Dell & WCOSS-Cray:
 `> cat fv3gfs_chgres.sh | bsub`
 
 You will end up with ICs in $PTMP/$PSLOT in the structure expected for your COMROT, so recommend setting $PTMP/$PSLOT to what you will use for your experiment so you’re ready to go when it’s done and your EXPDIR is set up.
+
+### Inputs from GFSv15 (FV3GFS)
+
+The new chgres_cube code is available from the UFS_UTILS repository on GitHub (maintained by George Gayno). The following branch can be used to convert FV3GFS ICs to a different resolution or number of layers. NOTE: Only currently supported on Hera. WCOSS support coming soon.
+
+#### Clone UFS_UTILS branch
+
+```
+git clone https://github.com/GeorgeGayno-NOAA/UFS_UTILS.git
+cd UFS_UTILS
+git checkout feature/gdas_init
+```
+
+#### Build UFS_UTILS clone:
+
+```
+cd sorc
+sh build_all_ufs_utils.sh
+sh link_fixdirs.sh emc $MACHINE
+```
+
+...where $MACHINE is "cray", "dell", "hera", or "jet".
+
+#### Configure your conversion
+
+```
+cd ../gdas_init
+vi config
+```
+
+Read the doc block at the top of the config and adjust the variables to meet you needs (e.g. yy, mm, dd, hh for SDATE).
+
+#### Submit conversion script
+
+```
+./driver_hera.sh
+```
+
+#### Check output
+
+#### Report bugs
+
+This is a preliminary version of the new chgres_cube code/scripts. Please report bugs to George Gayno (george.gayno@noaa.gov) and Kate Friedman (kate.friedman@noaa.gov).
 
 ## Warm starts (from production)
 
