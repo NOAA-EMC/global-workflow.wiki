@@ -136,9 +136,11 @@ Most users will initiate their experiments with cold start ICs unless running hi
 
 ## Cold starts
 
+The following information is for users needing to generated initial conditions for a cycled experiment that will run at a different resolution or layer count than the operational FV3GFS (C768C384L64). Users running free-forecast experiments can utilize the built-in initial condition creation steps and do not need to prepare initial conditions.
+
 ### Inputs from GFSv14 (GFS-GSM)
 
-If you need to prepare ICs for cycling or free-forecasts, then you can run the following script which will pull GFS-GSM output off HPSS to convert to FV3 ICs (Note: this script is currently only one-way, GFS->FV3, and does not do FV3<->FV3 resolution change conversions). FV3<->FV3 conversion can be done with new global_chgres code (chgres_cube) available from UFS_UTILS. See the next section for FV3<->FV3 conversions.
+If you need to prepare ICs for cycling or free-forecasts, then you can run the following script which will pull GFS-GSM output off HPSS to convert to FV3 ICs (Note: this script is currently only one-way, GFS->FV3, and does not do FV3<->FV3 resolution change conversions). FV3<->FV3 conversion can be done with new global_chgres code (chgres_cube) available from UFS_UTILS. [See the next section for FV3<->FV3 conversions.](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS/_edit#inputs-from-gfsv15-fv3gfs)
 
 `sorc/ufs_utils.fd/ush/fv3gfs_chgres.sh`
 
@@ -170,7 +172,7 @@ You will end up with ICs in $PTMP/$PSLOT in the structure expected for your COMR
 
 The new chgres_cube code is available from the UFS_UTILS repository on GitHub (maintained by George Gayno). The following branch can be used to convert FV3GFS ICs to a different resolution or number of layers. NOTE: Only currently supported on Hera. WCOSS support coming soon.
 
-#### Clone UFS_UTILS branch
+#### Clone UFS_UTILS branch:
 
 ```
 git clone https://github.com/GeorgeGayno-NOAA/UFS_UTILS.git
@@ -188,7 +190,7 @@ sh link_fixdirs.sh emc $MACHINE
 
 ...where $MACHINE is "cray", "dell", "hera", or "jet".
 
-#### Configure your conversion
+#### Configure your conversion:
 
 ```
 cd ../gdas_init
@@ -197,15 +199,25 @@ vi config
 
 Read the doc block at the top of the config and adjust the variables to meet you needs (e.g. yy, mm, dd, hh for SDATE).
 
-#### Submit conversion script
+#### Submit conversion script:
 
 ```
-./driver_hera.sh
+./driver_$MACHINE.sh
 ```
 
-#### Check output
+...where $MACHINE is currently just "hera". Additional options will be available as support for other machines expands.
 
-#### Report bugs
+90 jobs will be submitted:
+- 9 jobs to pull inputs off HPSS (1 for deterministic and 8 for the EnKF ensemble members)
+- 81 jobs to run chgres (1 for deterministic/hires and 80 for each EnKF ensemble member)
+
+The chgres jobs will have a dependency on the data-pull jobs and will wait to run until all data-pull jobs have completed.
+
+#### Check output:
+
+In the config you will have defined an output folder called $OUTDIR. The converted/chgres'd output will be found there, including the needed abias and radstat initial condition files. The files will be in the needed directory structure for the global-workflow/FV3GFS system, therefore a user can move the contents of their $OUTDIR directly into their $ROTDIR/$COMROT.
+
+#### Report bugs:
 
 This is a preliminary version of the new chgres_cube code/scripts. Please report bugs to George Gayno (george.gayno@noaa.gov) and Kate Friedman (kate.friedman@noaa.gov).
 
