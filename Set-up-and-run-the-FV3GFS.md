@@ -140,7 +140,7 @@ The following information is for users needing to generated initial conditions f
 
 ### Inputs from GFSv14 (GFS-GSM)
 
-If you need to prepare ICs for cycling or free-forecasts, then you can run the following script which will pull GFS-GSM output off HPSS to convert to FV3 ICs (Note: this script is currently only one-way, GFS->FV3, and does not do FV3<->FV3 resolution change conversions). FV3<->FV3 conversion can be done with new global_chgres code (chgres_cube) available from UFS_UTILS. [See the next section for FV3<->FV3 conversions.](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS/_edit#inputs-from-gfsv15-fv3gfs)
+If you need to prepare ICs for cycling or free-forecasts, then you can run the following script which will pull GFS-GSM output off HPSS to convert to FV3 ICs (Note: this script is currently only one-way, GFS->FV3, and does not do FV3<->FV3 resolution change conversions). FV3<->FV3 conversion can be done with new global_chgres code (chgres_cube) available from UFS_UTILS. See the next section for FV3<->FV3 conversions.
 
 `sorc/ufs_utils.fd/ush/fv3gfs_chgres.sh`
 
