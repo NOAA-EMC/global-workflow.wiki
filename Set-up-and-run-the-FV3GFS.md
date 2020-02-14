@@ -202,10 +202,10 @@ Read the doc block at the top of the config and adjust the variables to meet you
 #### Submit conversion script:
 
 ```
-./driver_$MACHINE.sh
+./driver.$MACHINE.sh
 ```
 
-...where $MACHINE is currently just "hera". Additional options will be available as support for other machines expands.
+...where $MACHINE is currently "dell" or "hera". Additional options will be available as support for other machines expands.
 
 90 small jobs will be submitted:
 - 9 jobs to pull inputs off HPSS (1 for deterministic and 8 for the EnKF ensemble members)
