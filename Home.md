@@ -22,3 +22,4 @@ http://www.emc.ncep.noaa.gov/gmb/emc.glopara/vsdb/gfs2019b/
   * [Monitor the run](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#monitor-your-rocoto-based-run)
   * [View experiment output](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#view-experiment-output)
   * [Common errors, known issues, and their solutions](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#common-errors-known-issues-and-their-solutions)
+* [Plotting FV3GFS Output](https://github.com/NOAA-EMC/global-workflow/wiki/Plotting-FV3GFS-output)
