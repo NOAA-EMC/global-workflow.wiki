@@ -1,7 +1,9 @@
 # Global Workflow 
 ### Superstructure currently supporting the Finite-Volume on a Cubed-Sphere Global Forecast System (FV3GFS)
 
-**Current version in HEAD of repo: pre-GFSv16 ("develop" branch no longer reproduces production GFSv15, the "operations" branch does still reproduce GFSv15.2.7)**
+**State of develop (HEAD):** pre-GFSv16
+
+**State of operations branch:** GFSv15.2.9
 
 Join the glopara listserv to get updates on the global-workflow and FV3GFS:
 
@@ -10,6 +12,10 @@ https://www.lstsrv.ncep.noaa.gov/mailman/listinfo/ncep.list.emc.glopara-announce
 Official verification page for FV3GFS Q2FY19 upgrade:
 
 http://www.emc.ncep.noaa.gov/gmb/emc.glopara/vsdb/gfs2019b/
+
+## How to develop global-workflow
+
+See the ["Development of global-workflow"](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-global-workflow) section.
 
 ## How to use global-workflow to run FV3GFS:
 
