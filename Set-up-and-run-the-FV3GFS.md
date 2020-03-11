@@ -755,7 +755,7 @@ drwxr-sr-x  13 Joe.Schmo stmp  4096 Oct 22 07:07 vrfyarch
 * [Error: "ImportError" message when running setup script](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#error-importerror-message-when-running-setup-script)
 * [Error: curses default colors when running viewer](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#error-curses-default-colors-when-running-viewer)
 * [Issue: Directory name change for EnKF folder in COMROT](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#issue-directory-name-change-for-enkf-folder-in-comrot)
-* [Error: ssh variant setting when running checkout_externals](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#error-ssh-variant-setting-when-running-checkout_externals)
+* [Error: Git ssh variant setting when running checkout_externals](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#error-ssh-variant-setting-when-running-checkout_externals)
 
 ## Error: "ImportError" message when running setup script
 
@@ -797,7 +797,7 @@ _curses.error: use_default_colors() returned ERR
 
 **Fix:** Older tarballs on HPSS will have the older directory name with the period between 'enkf' and 'gdas'. Make sure to rename folder to 'enkfgdas.$PDY' after obtaining. Only an issue for the initial cycle.
 
-## Error: ssh variant setting when running checkout_externals
+## Error: Git ssh variant setting when running checkout_externals
 
 Error seen on WCOSS-Cray (Luna/Surge).
 
@@ -817,7 +817,7 @@ Process did not run successfully; returned status 128:
 See above for output from failed command.
 ```
 
-**Cause:** ssh variant 'simple' does not support setting port
+**Cause:** Git ssh variant 'simple' does not support setting port
 
 **Solution:** Adjust git config ssh setting:
 
