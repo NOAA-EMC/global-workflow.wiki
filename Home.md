@@ -11,6 +11,8 @@ Official verification page for FV3GFS Q2FY19 upgrade:
 
 http://www.emc.ncep.noaa.gov/gmb/emc.glopara/vsdb/gfs2019b/
 
+## How to use global-workflow to run FV3GFS:
+
 * [FV3GFS Components](https://github.com/NOAA-EMC/global-workflow/wiki/FV3GFS-components)
 * [FV3GFS System Jobs](https://github.com/NOAA-EMC/global-workflow/wiki/FV3GFS-system-jobs)
 * [HPC Settings for Success](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings)
