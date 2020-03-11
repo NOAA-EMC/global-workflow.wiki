@@ -752,6 +752,10 @@ drwxr-sr-x  13 Joe.Schmo stmp  4096 Oct 22 07:07 vrfyarch
 
 # Common errors, known issues, and their solutions
 
+* [Error: "ImportError" message when running setup script](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#error-importerror-message-when-running-setup-script)
+* [Error: curses default colors when running viewer](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#error-curses-default-colors-when-running-viewer)
+* [Issue: Directory name change for EnKF folder in COMROT](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#issue-directory-name-change-for-enkf-folder-in-comrot)
+
 ## Error: "ImportError" message when running setup script
 
 Example of error:
