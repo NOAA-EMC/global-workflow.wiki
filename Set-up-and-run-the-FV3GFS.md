@@ -811,7 +811,7 @@ ERROR:root:Failed with output:
     fatal: ssh variant 'simple' does not support setting port
 
 ERROR: In directory
-    /gpfs/hps3/emc/global/noscrub/Kate.Friedman/git/feature-manage_externals/sorc
+    /gpfs/hps3/emc/global/noscrub/Joe.Schmo/git/feature-manage_externals/sorc
 Process did not run successfully; returned status 128:
     git clone --quiet ssh://vlab.ncep.noaa.gov:29418/NEMSfv3gfs fv3gfs.fd
 See above for output from failed command.
