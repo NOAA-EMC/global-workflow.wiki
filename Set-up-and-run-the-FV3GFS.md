@@ -136,51 +136,21 @@ Most users will initiate their experiments with cold start ICs unless running hi
 
 ## Cold starts
 
-The following information is for users needing to generated initial conditions for a cycled experiment that will run at a different resolution or layer count than the operational FV3GFS (C768C384L64). Users running free-forecast experiments can utilize the built-in initial condition creation steps and do not need to prepare initial conditions.
+The following information is for users needing to generate initial conditions for a cycled experiment that will run at a different resolution or layer amount than the operational FV3GFS (C768C384L64). Users running free-forecast experiments can utilize the built-in initial condition creation steps and do not need to prepare initial conditions.
 
-### Inputs from GFSv14 (GFS-GSM)
+The new chgres_cube code is available from the UFS_UTILS repository on GitHub (maintained by George Gayno) and can be used to convert GFS ICs to a different resolution or number of layers. The chgres_cube code/scripts currently support the following GFS inputs:
 
-If you need to prepare ICs for cycling or free-forecasts, then you can run the following script which will pull GFS-GSM output off HPSS to convert to FV3 ICs (Note: this script is currently only one-way, GFS->FV3, and does not do FV3<->FV3 resolution change conversions). FV3<->FV3 conversion can be done with new global_chgres code (chgres_cube) available from UFS_UTILS. See the next section for FV3<->FV3 conversions.
+* pre-GFSv14 (GFS-GSM)
+* GFSv14 (GFS-GSM)
+* GFSv15 (FV3GFS)
 
-`sorc/ufs_utils.fd/ush/fv3gfs_chgres.sh`
-
-This script lives within the UFS_utils repo and is checkout out/linked from sorc/ufs_utils.fd/ush. Use/run from the ufs_utils.fd/ush folder.
-
-#### 1) Open script and change the following settings for your needs:
-
-* jobcard, ACCOUNT and machine (Find the jobcard and machine variable at the top of the script that corresponds to where you wish to run and remove the extra "#"s if needed. Change the ACCOUNT setting to the account you have access to. Make sure the other machine jobcard info is double commented out "##".)
-* PSLOT (your experiment name)
-* CDATE (your experiment start date)
-* CDUMP (gdas = cycled with EnKF, gfs = free-forecast only)
-* CASE_HIGH (deterministic resolution)
-* CASE_ENKF (EnKF ensemble resolution)
-* PTMP (where your ICs will end up)
-
-#### 2) Run the script:
-
-Hera (SLURM):
-
-`> sbatch fv3gfs_chgres.sh`
-
-WCOSS-Dell & WCOSS-Cray:
-
-`> cat fv3gfs_chgres.sh | bsub`
-
-You will end up with ICs in $PTMP/$PSLOT in the structure expected for your COMROT, so recommend setting $PTMP/$PSLOT to what you will use for your experiment so you’re ready to go when it’s done and your EXPDIR is set up.
-
-### Inputs from GFSv15 (FV3GFS)
-
-The new chgres_cube code is available from the UFS_UTILS repository on GitHub (maintained by George Gayno). The following branch can be used to convert FV3GFS ICs to a different resolution or number of layers. NOTE: Only currently supported on Hera. WCOSS support coming soon.
-
-#### Clone UFS_UTILS branch:
+#### Clone UFS_UTILS:
 
 ```
-git clone https://github.com/GeorgeGayno-NOAA/UFS_UTILS.git
-cd UFS_UTILS
-git checkout feature/gdas_init
+git clone https://github.com/NOAA-EMC/UFS_UTILS.git
 ```
 
-#### Build UFS_UTILS clone:
+#### Build UFS_UTILS:
 
 ```
 cd sorc
@@ -193,7 +163,7 @@ sh link_fixdirs.sh emc $MACHINE
 #### Configure your conversion:
 
 ```
-cd ../gdas_init
+cd util/gdas_init
 vi config
 ```
 
@@ -205,7 +175,7 @@ Read the doc block at the top of the config and adjust the variables to meet you
 ./driver.$MACHINE.sh
 ```
 
-...where $MACHINE is currently "dell" or "hera". Additional options will be available as support for other machines expands.
+...where $MACHINE is currently "dell" or "cray" or "hera". Additional options will be available as support for other machines expands.
 
 90 small jobs will be submitted:
 - 9 jobs to pull inputs off HPSS (1 for deterministic and 8 for the EnKF ensemble members)
