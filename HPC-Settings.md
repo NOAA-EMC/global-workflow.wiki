@@ -2,13 +2,18 @@ This section discusses HPC environmental settings recommended for successful run
 
 ## WCOSS-Cray Git settings
 
-On the WCOSS-Cray machines (Surge and Luna) make sure to use Git v2.18.0:
+Git version: make sure to use Git v2.18.0:
 
-`module load git/2.18.0`
+`$ module load git/2.18.0`
 
-Also, for proper display of Git command output (e.g. git branch and git diff) type the following once on both machines:
+For proper display of Git command output (e.g. git branch and git diff) type the following once on both machines:
 
-`git config --global core.pager 'less -FRX'`
+`$ git config --global core.pager 'less -FRX'`
+
+For the manage_externals utility functioning:
+
+* Error: `fatal: ssh variant 'simple' does not support setting port`
+* Fix: `$ git config --global ssh.variant ssh`
 
 ## Hera settings
 
