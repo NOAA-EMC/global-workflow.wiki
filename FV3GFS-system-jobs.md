@@ -12,6 +12,8 @@ An experimental run is different from operations in the following ways:
 
 Downstream jobs (e.g. awips, gempak, etc.) are not included in the diagram. Those jobs are not normally run in developmental tests.
 
+![](https://github.com/KateFriedman-NOAA/global-workflow/blob/feature/documentation/docs/Global%20Model%20Parallel%20Sequencing.png?raw=true)
+
 # Purpose of sequence jobs
 
 | Job Name | Purpose |
