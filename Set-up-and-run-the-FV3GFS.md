@@ -1,5 +1,6 @@
 **Sections:**
 
+* [Obtain restricted data access](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings#restricted-data-access)
 * [Clone and build global-workflow](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS/#clone-and-build-global-workflow)
   * [Quick instructions](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#quick-instructions)
   * [1) Clone workflow and component repositories](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#1-clone-workflow-and-component-repositories)
