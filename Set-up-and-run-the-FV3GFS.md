@@ -25,7 +25,7 @@
   * [Set up your experiment cron](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#set-up-your-experiment-cron)
 * [Monitor your rocoto-based run](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#monitor-your-rocoto-based-run)
   * [Use rocoto commands on the command line](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#use-rocoto-commands-on-the-command-line)
-  * [https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#use-rocoto-viewer](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#use-rocoto-viewer)
+  * [Use the rocoto viewer](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#use-rocoto-viewer)
 * [View experiment output](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#view-experiment-output)
   * [free-forecast](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#free-forecast-1)
   * [cycled](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#cycled-1)
