@@ -1,5 +1,19 @@
 This section discusses HPC environmental settings recommended for successful runs of the FV3GFS.
 
+## Restricted data access
+
+The FV3GFS system ingests dump data files that contain global observation data. A number of these dump files contain restricted data which means those files come with an extra level of permissions called restricted or ‘rstprod’. Users who wish to run cycled FV3GFS experiments, which both utilizes restricted observation data and produces output containing restricted data, will need to gain rstprod group access.
+
+To request rstprod access, do either a and/or b below:
+
+a) If you need restricted data access on WCOSS, fill out form here:
+
+https://www.nco.ncep.noaa.gov/sib/restricted_data/restricted_data_sib/
+
+b) If you need restricted data access on RDHPCS systems: go to the AIM system, click on "Request new access to a project", select the rstprod project, provide justification for needed access, and submit the request:
+
+https://aim.rdhpcs.noaa.gov/
+
 ## WCOSS-Cray Git settings
 
 Git version: make sure to use Git v2.18.0:
