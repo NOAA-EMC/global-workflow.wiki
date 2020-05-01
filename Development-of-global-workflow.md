@@ -43,7 +43,7 @@ As development in the main authoritative repository moves forward you will need 
 ```
 $ git clone https://github.com/JoeSchmo-NOAA/global-workflow.git ./fork
 $ cd fork
-$ git checkout feature/new_thing
+$ git checkout feature/my_new_thing
 ```
 
 2. Add upstream info to your clone so it knows where to merge from. The term "upstream" refers to the authoritative repository from which the fork was created.
@@ -58,10 +58,10 @@ $ git remote add upstream https://github.com/NOAA-EMC/global-workflow.git
 $ git fetch upstream
 ```
 
-4. Merge upstream feature/new_thing into your branch:
+4. Merge upstream feature/other_new_thing into your branch:
 
 ```
-$ git merge upstream/feature/new_thing
+$ git merge upstream/feature/other_new_thing
 ```
 
 5. Resolve any conflicts and perform any needed "add"s or "commit"s for conflict resolution. 
@@ -69,7 +69,7 @@ $ git merge upstream/feature/new_thing
 6. Push the merged copy back up to your fork (origin):
 
 ```
-$ git push origin feature/new_thing
+$ git push origin feature/my_new_thing
 ```
 
 6. Note the sync in the GitHub issue tracking your work.
