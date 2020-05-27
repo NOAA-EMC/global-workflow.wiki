@@ -148,14 +148,14 @@ The new chgres_cube code is available from the UFS_UTILS repository on GitHub (m
 #### Clone UFS_UTILS:
 
 ```
-git clone https://github.com/NOAA-EMC/UFS_UTILS.git
+git clone --recursive https://github.com/NOAA-EMC/UFS_UTILS.git
 ```
 
 #### Build UFS_UTILS:
 
 ```
-cd sorc
-sh build_all_ufs_utils.sh
+sh build_all.sh
+cd fix
 sh link_fixdirs.sh emc $MACHINE
 ```
 
