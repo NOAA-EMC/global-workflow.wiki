@@ -5,6 +5,7 @@
   * Major new features or port work (who: generally code managers and/or members of global-workflow-developers team)
 * In a fork:
   * Everything and everyone else
+  * How do I fork this repository? See the following GitHub documentation on forking repos: https://help.github.com/en/github/getting-started-with-github/fork-a-repo
 
 ## Protected branches
 
