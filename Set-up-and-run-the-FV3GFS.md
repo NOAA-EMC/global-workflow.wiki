@@ -382,6 +382,8 @@ Scripts that will be used:
 
 ### 1) Run experiment generator script (creates EXPDIR and COMROT)
 
+**_NOTE: The following command examples include variables for reference but users should not use environmental variables to submit the commands. Exporting variables like EXPDIR to your environment causes an error when the python scripts run. Please explicitly include the argument inputs when running both setup scripts._**
+
 ```
 cd ush/rocoto
 ./setup_expt_fcstonly.py --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --res $RES --gfs_cyc $GFS_CYC --comrot $COMROT --expdir $EXPDIR
@@ -396,6 +398,13 @@ cd ush/rocoto
 * $GFS_CYC is the forecast frequency (0 = none, 1 = 00z only [default], 2 = 00z & 12z, 4 = all cycles)
 * $COMROT is the path to your experiment output directory. DO NOT include PSLOT folder at end of path, it’ll be built for you.
 * $EXPDIR is the path to your experiment directory where your configs will be placed and where you will find your workflow monitoring files (i.e. rocoto database and xml file). DO NOT include PSLOT folder at end of path, it will be built for you.
+
+Example:
+
+```
+cd ush/rocoto
+./setup_expt_fcstonly.py --pslot test --configdir /home/Joe.Schmo/git/global-workflow --idate 2020010100 --edate 2020010118 --res 384 --gfs_cyc 4 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir
+```
 
 ### 2) Set user and experiment settings
 
@@ -420,6 +429,12 @@ Now is also the time to change any other variables/settings you wish to change i
 ./setup_workflow_fcstonly.py --expdir $EXPDIR/$PSLOT
 ```
 
+Example:
+
+```
+./setup_workflow_fcstonly.py --expdir /some_safe_disk_area/Joe.Schmo/expdir/test
+```
+
 ### 4) Resulting files from setup scripts
 
 You will now have a rocoto xml file in your EXPDIR ($PSLOT.xml) and a crontab file generated for your use. If you do not have a crontab file you may not have had the rocoto module loaded. To fix this: load a rocoto module and then rerun setup_workflow*.py script again. Cron is handled differently on WCOSS-Dell so follow different instructions for setting up your rocoto cron on Mars/Venus.
@@ -432,9 +447,18 @@ Scripts that will be used:
 
 ### 1) Run experiment generator script (creates EXPDIR and COMROT)
 
+**_NOTE: The following command examples include variables for reference but users should not use environmental variables to submit the commands. Exporting variables like EXPDIR to your environment causes an error when the python scripts run. Please explicitly include the argument inputs when running both setup scripts._**
+
 ```
 cd ush/rocoto
 ./setup_expt.py --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --comrot $COMROT --expdir $EXPDIR [ --icsdir $ICSDIR --resdet $RESDET --resens $RESENS --nens $NENS --gfs_cyc $GFS_CYC ]
+```
+
+Example:
+
+```
+cd ush/rocoto
+./setup_expt.py --pslot test --configdir /home/Joe.Schmo/git/global-workflow --idate 2020010100 --edate 2020010118 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --resdet 384 --resens 192 --nens 80 --gfs_cyc 4
 ```
 
 ...where:
@@ -512,6 +536,12 @@ Now is also the time to change any other variables/settings you wish to change i
 
 ```
 ./setup_workflow.py --expdir $EXPDIR/$PSLOT
+```
+
+Example:
+
+```
+./setup_workflow.py --expdir /some_safe_disk_area/Joe.Schmo/expdir/test
 ```
 
 ### 4) Resulting files from setup scripts
