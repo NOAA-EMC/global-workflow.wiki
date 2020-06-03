@@ -59,6 +59,12 @@ $ git remote add upstream https://github.com/NOAA-EMC/global-workflow.git
 $ git fetch upstream
 ```
 
+Later on you can update your fork's remote information by doing the following command:
+
+```
+$ git remote update
+```
+
 4. Merge upstream feature/other_new_thing into your branch:
 
 ```
