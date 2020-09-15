@@ -1,6 +1,6 @@
 # Workflow Job Sequence
 
-FV3GFS experiments employ the global model parallel sequencing (shown below). The system utilizes a collection of scripts that perform the tasks for each step.
+Global Workflow experiments employ the global model parallel sequencing (shown below). The system utilizes a collection of scripts that perform the tasks for each step.
 
 As with the operational system, the gdas provides the guess fields for the gfs. The gdas runs for each cycle (00, 06, 12, and 18 UTC), however, to save time and space in experiments the gfs (right side of the diagram) is initially setup to run for only the 00 UTC cycle. (See the "run GFS this cycle?" portion of the diagram) The option to run the GFS for all four cycles is available (see gfs_cyc variable in configuration file).
 
