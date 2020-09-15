@@ -21,10 +21,10 @@ See the ["Development of global-workflow"](https://github.com/NOAA-EMC/global-wo
 
 ## How to use global-workflow to run FV3GFS:
 
-* [FV3GFS Components](https://github.com/NOAA-EMC/global-workflow/wiki/FV3GFS-components)
-* [FV3GFS System Jobs](https://github.com/NOAA-EMC/global-workflow/wiki/FV3GFS-system-jobs)
+* [GFS Components](https://github.com/NOAA-EMC/global-workflow/wiki/FV3GFS-components)
+* [GFS System Jobs](https://github.com/NOAA-EMC/global-workflow/wiki/FV3GFS-system-jobs)
 * [HPC Settings for Success](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings)
-* [Set up and run the FV3GFS](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS)
+* [Set up and run the GFS](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS)
   * [Clone and build](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#clone-and-build-global-workflow)
   * [Prepare initial conditions](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#prepare-initial-conditions)
   * [Run setup scripts to generate experiment](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#run-setup-scripts-to-generate-experiment)
