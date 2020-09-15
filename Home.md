@@ -19,17 +19,17 @@ https://www.lstsrv.ncep.noaa.gov/mailman/listinfo/ncep.list.emc.glopara-announce
 
 See the ["Development of global-workflow"](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-global-workflow) section.
 
-## How to use global-workflow to run FV3GFS:
+## How to use global-workflow to run the GFS:
 
-* [GFS Components](https://github.com/NOAA-EMC/global-workflow/wiki/FV3GFS-components)
-* [GFS System Jobs](https://github.com/NOAA-EMC/global-workflow/wiki/FV3GFS-system-jobs)
+* [GFS Components](https://github.com/NOAA-EMC/global-workflow/wiki/Global-Workflow-Components)
+* [GFS System Jobs](https://github.com/NOAA-EMC/global-workflow/wiki/Global-Workflow-System-Jobs)
 * [HPC Settings for Success](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings)
-* [Set up and run the GFS](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS)
-  * [Clone and build](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#clone-and-build-global-workflow)
-  * [Prepare initial conditions](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#prepare-initial-conditions)
-  * [Run setup scripts to generate experiment](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#run-setup-scripts-to-generate-experiment)
-  * [Start the run](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#start-the-run)
-  * [Monitor the run](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#monitor-your-rocoto-based-run)
-  * [View experiment output](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#view-experiment-output)
-  * [Common errors, known issues, and their solutions](https://github.com/NOAA-EMC/global-workflow/wiki/Set-up-and-run-the-FV3GFS#common-errors-known-issues-and-their-solutions)
-* [Plotting FV3GFS Output](https://github.com/NOAA-EMC/global-workflow/wiki/Plotting-FV3GFS-output)
+* [Set up and run the GFS](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow)
+  * [Clone and build](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#clone-and-build-global-workflow)
+  * [Prepare initial conditions](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#prepare-initial-conditions)
+  * [Run setup scripts to generate experiment](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#run-setup-scripts-to-generate-experiment)
+  * [Start the run](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#start-the-run)
+  * [Monitor the run](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#monitor-your-rocoto-based-run)
+  * [View experiment output](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#view-experiment-output)
+  * [Common errors, known issues, and their solutions](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#common-errors-known-issues-and-their-solutions)
+* [Plotting Output](https://github.com/NOAA-EMC/global-workflow/wiki/Plotting-output)
