@@ -1,14 +1,13 @@
 # Global Workflow 
 ### Superstructure currently supporting the Finite-Volume on a Cubed-Sphere Global Forecast System (FV3GFS)
 
-**State of develop (HEAD) branch:** pre-GFSv16
+**State of develop (HEAD) branch:** GFSv16 beta
 
-**State of operations branch:** GFS v15.3.1 (tag: [NCO-v15.3.1](https://github.com/NOAA-EMC/global-workflow/tree/NCO-v15.3.1))
+**State of operations branch:** GFS v15.3.2 (tag: [NCO-v15.3.2](https://github.com/NOAA-EMC/global-workflow/tree/NCO-v15.3.2))
 
 ## Code managers
 
 * Kate Friedman (@KateFriedman-NOAA / kate.friedman@noaa.gov)
-* Hang Lei (@Hang-Lei-NOAA / hang.lei@noaa.gov)
 
 ## Announcements
 
