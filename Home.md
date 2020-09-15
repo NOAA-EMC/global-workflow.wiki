@@ -1,5 +1,5 @@
 # Global Workflow 
-### Superstructure currently supporting the Finite-Volume on a Cubed-Sphere Global Forecast System (GFS)
+### Superstructure supporting the Finite-Volume on a Cubed-Sphere Global Forecast System (FV3GFS)
 
 **State of develop (HEAD) branch:** GFSv16 beta
 
