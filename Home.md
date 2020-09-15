@@ -1,5 +1,5 @@
 # Global Workflow 
-### Superstructure currently supporting the Finite-Volume on a Cubed-Sphere Global Forecast System (FV3GFS)
+### Superstructure currently supporting the Finite-Volume on a Cubed-Sphere Global Forecast System (GFS)
 
 **State of develop (HEAD) branch:** GFSv16 beta
 
@@ -11,7 +11,7 @@
 
 ## Announcements
 
-Join the glopara listserv to get updates on the global-workflow and FV3GFS:
+Join the glopara listserv to get updates on the global-workflow:
 
 https://www.lstsrv.ncep.noaa.gov/mailman/listinfo/ncep.list.emc.glopara-announce
 
