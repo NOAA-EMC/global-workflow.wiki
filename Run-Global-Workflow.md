@@ -36,7 +36,7 @@
 
 # Clone and build global-workflow
 
-This section will provide details on cloning, building, linking, setting up, and running the FV3GFS with the ROCOTO workflow manager.
+This section will provide details on cloning, building, linking, setting up, and running the global-workflow with the ROCOTO workflow manager.
 
 ## Quick instructions
 
@@ -112,7 +112,7 @@ b) run individual build scripts also available in /sorc folder for each componen
 
 ## 3) Link components
 
-At runtime the FV3GFS needs all pieces in place within the main superstructure. To establish this a link script is run to create symlinks from the top level folders down to component files checked out in /sorc folders.
+At runtime the global-workflow needs all pieces in place within the main superstructure. To establish this a link script is run to create symlinks from the top level folders down to component files checked out in /sorc folders.
 
 After running the checkout and build scripts run the link script:
 
@@ -129,15 +129,15 @@ Example:
 
 # Prepare initial conditions
 
-There are two types of initial conditions for the FV3GFS:
-1. Warm start: these ICs are taken directly from either the FV3GFS in production or an experiment "warmed" up (at least one cycle in).
+There are two types of initial conditions for the global-workflow:
+1. Warm start: these ICs are taken directly from either the GFS in production or an experiment "warmed" up (at least one cycle in).
 2. Cold start: any ICs converted to a new resolution or grid (e.g. GSM-GFS -> FV3GFS). These ICs are often prepared by global_chgres (change resolution).
 
 Most users will initiate their experiments with cold start ICs unless running high resolution (C768 deterministic with C384 EnKF) for a date with warm starts available. It is _not recommended_ to run high resolution unless required or as part of final testing.
 
 ## Cold starts
 
-The following information is for users needing to generate initial conditions for a cycled experiment that will run at a different resolution or layer amount than the operational FV3GFS (C768C384L64). Users running free-forecast experiments can utilize the built-in initial condition creation steps and do not need to prepare initial conditions.
+The following information is for users needing to generate initial conditions for a cycled experiment that will run at a different resolution or layer amount than the operational GFS (C768C384L64). Users running free-forecast experiments can utilize the built-in initial condition creation steps and do not need to prepare initial conditions.
 
 The new chgres_cube code is available from the UFS_UTILS repository on GitHub (maintained by George Gayno) and can be used to convert GFS ICs to a different resolution or number of layers. The chgres_cube code/scripts currently support the following GFS inputs:
 
@@ -186,7 +186,7 @@ The chgres jobs will have a dependency on the data-pull jobs and will wait to ru
 
 #### Check output:
 
-In the config you will have defined an output folder called $OUTDIR. The converted/chgres'd output will be found there, including the needed abias and radstat initial condition files. The files will be in the needed directory structure for the global-workflow/FV3GFS system, therefore a user can move the contents of their $OUTDIR directly into their $ROTDIR/$COMROT.
+In the config you will have defined an output folder called $OUTDIR. The converted/chgres'd output will be found there, including the needed abias and radstat initial condition files. The files will be in the needed directory structure for the global-workflow system, therefore a user can move the contents of their $OUTDIR directly into their $ROTDIR/$COMROT.
 
 #### Report bugs:
 
@@ -194,7 +194,7 @@ This is a preliminary version of the new chgres_cube code/scripts. Please report
 
 ## Warm starts (from production)
 
-The FV3GFS v15 was implemented into production on June 12th, 2019 at 12z. The FV3GFS was spun up ahead of that cycle and thus production output for the system is available from the 00z cycle (2019061200) and later. Production output tarballs from the prior GFS v14 system are located in the same location on HPSS but have "hps" in the name to represent that it was run on the Cray, where as the FV3GFS now runs in production on the Dell and has "dell1" in the tarball name.
+The GFSv15 was implemented into production on June 12th, 2019 at 12z. The GFS was spun up ahead of that cycle and thus production output for the system is available from the 00z cycle (2019061200) and later. Production output tarballs from the prior GFSv14 system are located in the same location on HPSS but have "hps" in the name to represent that it was run on the Cray, where as the GFS now runs in production on the Dell and has "dell1" in the tarball name.
 
 See production output in the following location on HPSS:
 
