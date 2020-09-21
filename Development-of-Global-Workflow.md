@@ -24,7 +24,7 @@ Other authoritative repository branches may also be protected at the request of 
 
 ## How to get changes into develop (HEAD) branch
 
-The following steps should be followed in order to make changes to the develop branch of global-workflow. Communication with code managers throughout the process is encouraged. Code managers are: Kate Friedman (@KateFriedman-NOAA / kate.friedman@noaa.gov) and Hang Lei (@Hang-Lei-NOAA / hang.lei@noaa.gov)
+The following steps should be followed in order to make changes to the develop branch of global-workflow. Communication with the code manager throughout the process is encouraged (Kate Friedman - @KateFriedman-NOAA / kate.friedman@noaa.gov)
 
 1. Issue - Open issue to document changes. [Click here to open a new global-workflow issue.](https://github.com/NOAA-EMC/global-workflow/issues/new)
 2. GitFlow - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) procedures for development (branch names, forking vs branching, etc.). [Read more here about GitFlow at EMC.](https://docs.google.com/document/d/1H5McooP-ZmDIOhcy4zJwdFVk3DyjbJt_Nyqj4QGBRBU/edit?usp=sharing)
