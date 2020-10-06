@@ -137,7 +137,7 @@ Most users will initiate their experiments with cold start ICs unless running hi
 
 ## Cold starts
 
-The following information is for users needing to generate initial conditions for a cycled experiment that will run at a different resolution or layer amount than the operational GFS (C768C384L64). Users running free-forecast experiments can utilize the built-in initial condition creation steps and do not need to prepare initial conditions.
+The following information is for users needing to generate initial conditions for a cycled experiment that will run at a different resolution or layer amount than the operational GFS (C768C384L64).
 
 The new chgres_cube code is available from the UFS_UTILS repository on GitHub (maintained by George Gayno) and can be used to convert GFS ICs to a different resolution or number of layers. The chgres_cube code/scripts currently support the following GFS inputs:
 
