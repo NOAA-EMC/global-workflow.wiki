@@ -3,7 +3,7 @@
 
 **State of develop (HEAD) branch:** GFSv16 beta
 
-**State of operations branch:** GFS v15.3.2 (tag: [NCO-v15.3.2](https://github.com/NOAA-EMC/global-workflow/tree/NCO-v15.3.2))
+**State of operations branch:** GFS v15.3.3 (tag: [NCO-v15.3.3](https://github.com/NOAA-EMC/global-workflow/tree/NCO-v15.3.3))
 
 ## Code managers
 
