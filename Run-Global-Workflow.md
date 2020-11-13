@@ -349,9 +349,9 @@ Recent pre-implementation parallel series was for GFS v15 (Q2FY19):
     * ../$GDATE/gdas_restartb.tar
   * Cycled w/EnKF:
     * ../$CDATE/gdas_restarta.tar
-    * ../$CDATE/enkf.gdas_restarta_grp##.tar (where ## is 01 through 08)
+    * ../$CDATE/enkfgdas_restarta_grp##.tar (where ## is 01 through 08) (note, older tarballs may include a period between enkf and gdas: "enkf.gdas")
     * ../$GDATE/gdas_restartb.tar
-    * ../$GDATE/enkf.gdas_restartb_grp##.tar (where ## is 01 through 08)
+    * ../$GDATE/enkfgdas_restartb_grp##.tar (where ## is 01 through 08) (note, older tarballs may include a period between enkf and gdas: "enkf.gdas")
 * **Where do I put the warm-start initial conditions?** Extraction should occur right inside your COMROT. You may need to rename the enkf folder (enkf.gdas.$PDY -> enkfgdas.$PDY).
 
 | Time Period | Parallel Name | Archive Location on HPSS<br>(/NCEPDEV/emc-global/5year/...) |
