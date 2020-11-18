@@ -94,6 +94,15 @@ Once you have cloned the workflow repository it's time to checkout/clone its com
 ```
 > cd sorc
 > sh checkout.sh
+
+If wishing to run with the CCPP physics provide the "-c" flag with checkout.sh:
+
+> sh checkout.sh -c
+
+If wishing to run with the operational GTG UPP and WAFS (only for select users) provide the -o flag with checkout.sh:
+
+> sh checkout.sh -o
+
 ```
 
 Each component cloned via checkout.sh will have a log (checkout-COMPONENT.log). Check the screen output and logs for clone errors.
@@ -102,7 +111,16 @@ Each component cloned via checkout.sh will have a log (checkout-COMPONENT.log). 
 
 Under the /sorc folder is a script to build all components called build_all.sh. After running checkout.sh run this script to build all components codes:
 
-`sh build_all.sh`
+> sh build_all.sh
+
+If you plan to run with the CCPP physics then provide the -c flag to invoke CCPP build options for the FV3 (you must have run checkout.sh -c or recloned your fv3gfs.fd folder with a ufs-weather-model hash that supports the CCPP):
+
+> sh build_all.sh -c
+
+Alternatively, you can rerun build_fv3.sh after changing your fv3gfs.fd folder contents:
+
+> sh build_fv3.sh YES
+(where YES tells it to build with CCPP)
 
 A partial build option is also available via two methods:
 
@@ -547,6 +565,14 @@ Example:
 ### 4) Resulting files from setup scripts
 
 You will now have a rocoto xml file in your EXPDIR ($PSLOT.xml) and a crontab file generated for your use. If you do not have a crontab file you may not have had the rocoto module loaded. To fix this: load a rocoto module and then rerun setup_workflow*.py script again. Cron is handled differently on WCOSS-Dell so follow different instructions for setting up your rocoto cron on Mars/Venus.
+
+# Configure your run further
+
+## CCPP
+
+Set RUN_CCPP=YES in your $EXPDIR config.base before starting your run. No job reconfiguration occurs with the CCPP on.
+
+Further instructions on running with the CCPP can be found here: https://docs.google.com/document/d/13cyw96UJGcb6-grhBVaq8lONo6ARDGhS3BZQUbmuEmM/edit
 
 # Start the run
 
