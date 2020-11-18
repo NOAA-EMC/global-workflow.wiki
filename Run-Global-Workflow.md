@@ -21,6 +21,7 @@
     * [2) Set user and experiment settings](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#2-set-user-and-experiment-settings-1)
     * [3) Run workflow generator script (creates ROCOTO xml in EXPDIR)](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#3-run-workflow-generator-script-creates-rocoto-xml-in-expdir-1)
     * [4) Resulting files from setup scripts](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#4-resulting-files-from-setup-scripts-1)
+* [Configure your run further](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#configure-your-run-further)
 * [Start the run](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#start-the-run)
   * [Start your run from within your EXPDIR](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#start-your-run-from-within-your-expdir)
   * [Set up your experiment cron](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#set-up-your-experiment-cron)
@@ -94,15 +95,18 @@ Once you have cloned the workflow repository it's time to checkout/clone its com
 ```
 > cd sorc
 > sh checkout.sh
+```
 
 If wishing to run with the CCPP physics provide the "-c" flag with checkout.sh:
 
+```
 > sh checkout.sh -c
+```
 
 If wishing to run with the operational GTG UPP and WAFS (only for select users) provide the -o flag with checkout.sh:
 
+```
 > sh checkout.sh -o
-
 ```
 
 Each component cloned via checkout.sh will have a log (checkout-COMPONENT.log). Check the screen output and logs for clone errors.
@@ -111,15 +115,21 @@ Each component cloned via checkout.sh will have a log (checkout-COMPONENT.log). 
 
 Under the /sorc folder is a script to build all components called build_all.sh. After running checkout.sh run this script to build all components codes:
 
+```
 > sh build_all.sh
+```
 
 If you plan to run with the CCPP physics then provide the -c flag to invoke CCPP build options for the FV3 (you must have run checkout.sh -c or recloned your fv3gfs.fd folder with a ufs-weather-model hash that supports the CCPP):
 
+```
 > sh build_all.sh -c
+```
 
 Alternatively, you can rerun build_fv3.sh after changing your fv3gfs.fd folder contents:
 
+```
 > sh build_fv3.sh YES
+```
 (where YES tells it to build with CCPP)
 
 A partial build option is also available via two methods:
