@@ -2,7 +2,7 @@ This section discusses HPC environmental settings recommended for successful run
 
 ## Restricted data access
 
-The FV3GFS system ingests dump data files that contain global observation data. A number of these dump files contain restricted data which means those files come with an extra level of permissions called restricted or ‘rstprod’. Users who wish to run cycled FV3GFS experiments, which both utilizes restricted observation data and produces output containing restricted data, will need to gain rstprod group access.
+The GFS system ingests dump data files that contain global observation data. A number of these dump files contain restricted data which means those files come with an extra level of permissions called restricted or ‘rstprod’. Users who wish to run cycled GFS experiments, which both utilizes restricted observation data and produces output containing restricted data, will need to gain rstprod group access.
 
 To request rstprod access, do either a and/or b below:
 
