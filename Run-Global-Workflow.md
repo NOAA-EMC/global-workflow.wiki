@@ -697,6 +697,12 @@ Rerun task(s):
 rocotorewind -d /path/to/workflow/database/file -w /path/to/workflow/xml/file -c YYYYMMDDCCmm -t taskname
 ```
 
+Set a task to complete (overwrites current state):
+
+```
+rocotocomplete -d /path/to/workflow/database/file -w /path/to/workflow/xml/file -c YYYYMMDDCCmm -t taskname
+```
+
 Several dates and task names may be specified in the same command by adding more -c and -t options. However, lists are not allowed.
 
 ## Use rocoto viewer
