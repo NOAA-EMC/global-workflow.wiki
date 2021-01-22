@@ -1,4 +1,12 @@
-This section discusses HPC environmental settings recommended for successful runs of the FV3GFS.
+This section discusses HPC environmental settings recommended for successful runs of the FV3GFS, as well as contact information in case you need assistance from a particular HPC helpdesk.
+
+## HPC helpdesks
+
+* WCOSS: wcoss-helpdesk@noaa.gov   (cc: George.Liu if you need your account unlocked)
+* Hera: rdhpcs.hera.help@noaa.gov
+* Orion:  rdhpcs.orion.help@noaa.gov
+* HPSS: rdhpcs.hpss.help@noaa.gov
+* Gaea: oar.gfdl.help@noaa.gov
 
 ## Restricted data access
 
