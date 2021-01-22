@@ -23,7 +23,7 @@ See the ["Development of global-workflow"](https://github.com/NOAA-EMC/global-wo
 
 * [GFS Components](https://github.com/NOAA-EMC/global-workflow/wiki/Global-Workflow-Components)
 * [GFS System Jobs](https://github.com/NOAA-EMC/global-workflow/wiki/Global-Workflow-System-Jobs)
-* [HPC Settings for Success](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings)
+* [HPC Settings & Helpdesks](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings-&-Help)
 * [Set up and run the GFS](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow)
   * [Clone and build](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#clone-and-build-global-workflow)
   * [Prepare initial conditions](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#prepare-initial-conditions)
