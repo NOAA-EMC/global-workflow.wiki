@@ -40,7 +40,7 @@ The following steps should be followed in order to make changes to the develop b
 7. Complete - When review and testing is complete the code manager will complete the pull request and subsequent merge/commit.
 8. Cleanup - When complete the lead developer should delete the branch and close the issue. "Closing keywords" can be used in the PR to automatically close associated issues.
 
-## Commit messages
+## Commit message standards
 
 _**ALL**_ commits must follow best practices for commit messages: https://chris.beams.io/posts/git-commit/
 * Separate subject from body with a blank line
