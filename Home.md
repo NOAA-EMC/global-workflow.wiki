@@ -13,7 +13,7 @@
 
 ## Announcements
 
-Join the glopara listserv to get updates on the global-workflow:
+NOAA employees and affiliates can join the glopara-announce listserv to get updates on the global-workflow:
 
 https://www.lstsrv.ncep.noaa.gov/mailman/listinfo/ncep.list.emc.glopara-announce
 
