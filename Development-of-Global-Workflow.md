@@ -1,17 +1,18 @@
-## Code managers
-
-* Kate Friedman - @KateFriedman-NOAA / kate.friedman@noaa.gov
-* Walter Kolczynski - @WalterKolczynski-NOAA / walter.kolczynski@noaa.gov
-* Dan Iredell - @DanIredell-NOAA / dan.iredell@noaa.gov
-
-***
-
 Sections:
+* [Code managers](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#code-managers)
 * [Where to do development?](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#where-to-do-development)
 * [Protected branches](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#protected-branches)
 * [How to get changes into develop (HEAD) branch](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#how-to-get-changes-into-develop-head-branch)
 * [Commit message standards](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#commit-message-standards)
 * [How to sync fork with the authoritative repository](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#how-to-sync-fork-with-the-authoritative-repository)
+
+***
+
+## Code managers
+
+* Kate Friedman - @KateFriedman-NOAA / kate.friedman@noaa.gov
+* Walter Kolczynski - @WalterKolczynski-NOAA / walter.kolczynski@noaa.gov
+* Dan Iredell - @DanIredell-NOAA / dan.iredell@noaa.gov
 
 ## Where to do development?
 
