@@ -1,4 +1,10 @@
-This section discusses HPC environmental settings recommended for successful runs of the FV3GFS, as well as contact information in case you need assistance from a particular HPC helpdesk.
+This page discusses recommended HPC environmental settings and contact information in case you need assistance from a particular HPC helpdesk.
+
+## Experiment troubleshooting help
+
+Users may email Kate Friedman (kate.friedman@noaa.gov) questions or requests for troubleshooting assistance with their global-workflow experiments/parallels on supported platforms. For troubleshooting, please provide a brief description of the issue(s) and include relevant error messages and/or paths to logs for failed jobs.
+
+Any issues related to HPC/machine problems, and which are unrelated to the workflow itself, should go to the appropriate HPC helpdesk. See next section for HPC helpdesk contact emails.
 
 ## HPC helpdesks
 
@@ -22,7 +28,19 @@ b) If you need restricted data access on RDHPCS systems: go to the AIM system, c
 
 https://aim.rdhpcs.noaa.gov/
 
-## WCOSS-Cray Git settings
+## Git settings
+
+### Merges
+
+Use the following command to have merge commits include the one-line description of all the commits being merged (up to 200). You only need to do this once on each machine; it will be saved to your git settings:
+
+`git config --global merge.log 200`
+
+Use the --no-ff option to make sure there is always a merge commit when a fast-forward only is available. Exception: If the merge contains only a single commit, it can be applied as a fast-forward.
+
+For any merge with multiple commits, a short synopsis of the merge should appear between the title and the list of commit titles added by merge.log.
+
+### WCOSS-Cray
 
 Git version: make sure to use Git v2.18.0:
 
@@ -37,7 +55,7 @@ For the manage_externals utility functioning:
 * Error: `fatal: ssh variant 'simple' does not support setting port`
 * Fix: `$ git config --global ssh.variant ssh`
 
-## Hera settings
+## Stacksize on Hera
 
 Stacksize to avoid UPP/EMC_post hang
 
