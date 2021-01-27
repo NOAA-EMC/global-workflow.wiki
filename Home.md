@@ -5,19 +5,19 @@
 
 **State of operations branch:** GFS v15.3.5 (tag: [NCO-v15.3.5](https://github.com/NOAA-EMC/global-workflow/tree/NCO-v15.3.5))
 
-## Code managers
+## Code managers:
 
 * Kate Friedman - @KateFriedman-NOAA / kate.friedman@noaa.gov
 * Walter Kolczynski - @WalterKolczynski-NOAA / walter.kolczynski@noaa.gov
 * Dan Iredell - @DanIredell-NOAA / dan.iredell@noaa.gov
 
-## Announcements
+## Announcements:
 
 NOAA employees and affiliates can join the glopara-announce listserv to get updates on the global-workflow:
 
 https://www.lstsrv.ncep.noaa.gov/mailman/listinfo/ncep.list.emc.glopara-announce
 
-## How to develop global-workflow
+## How to develop global-workflow:
 
 See the ["Development of global-workflow"](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-global-workflow) section.
 
