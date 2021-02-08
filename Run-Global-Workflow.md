@@ -159,9 +159,21 @@ Example:
 
 There are two types of initial conditions for the global-workflow:
 1. Warm start: these ICs are taken directly from either the GFS in production or an experiment "warmed" up (at least one cycle in).
-2. Cold start: any ICs converted to a new resolution or grid (e.g. GSM-GFS -> FV3GFS). These ICs are often prepared by global_chgres (change resolution).
+2. Cold start: any ICs converted to a new resolution or grid (e.g. GSM-GFS -> FV3GFS). These ICs are often prepared by chgres_cube (change resolution utility).
 
 Most users will initiate their experiments with cold start ICs unless running high resolution (C768 deterministic with C384 EnKF) for a date with warm starts available. It is _not recommended_ to run high resolution unless required or as part of final testing.
+
+Resolutions:
+
+* C48 = 2­ degree ≈ 200km
+* C96 = 1­ degree ≈ 100km
+* C192 = 1/2­ degree ≈ 50km
+* C384 = 1/4 degree ≈ 25km
+* C768 = 1/8th degree ≈ 13km
+* C1152 ≈ 9km
+* C3072 ≈ 3km
+
+Fully tested/supported resolutions in global-workflow: C192, C384, C768
 
 ## Cold starts
 
