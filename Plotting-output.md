@@ -5,3 +5,9 @@ The ProdGSI repository contains a monitoring package called RadMon. This package
 The RadMon package can be found under the "util/Radiance_Monitor" folder within the ProdGSI. If checked out under global-workflow you will find it under "sorc/gsi.fd/util/Radiance_Monitor".
 
 If you have questions or issues getting the package to work for you please contact the developer of RadMon: Ed Safford (edward.safford@noaa.gov).
+
+## Forecast output
+
+To plot NetCDF output from the forecast model users can use "ferret" (available on select HPCs). Learn more in the following ferret tutorial presentation:
+
+https://docs.google.com/presentation/d/1bMi8gT59R8YML3SdmnXd1Emwk-aZ256e/edit#slide=id.p1
