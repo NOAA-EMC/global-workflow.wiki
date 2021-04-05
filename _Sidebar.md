@@ -5,3 +5,4 @@
 * [HPC Settings & Help](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings-&-Help)
 * [Plotting Output](https://github.com/NOAA-EMC/global-workflow/wiki/Plotting-output)
 * [Run Global-Workflow](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow)
+    * [Clone and build](https://github.com/NOAA-EMC/global-workflow/wiki/Clone-and-build-global-workflow)
