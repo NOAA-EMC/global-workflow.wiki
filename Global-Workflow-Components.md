@@ -10,11 +10,7 @@ The major components of the system are:
 * Forecast
 * Post-processing
 
-The Global Workflow repository (‘global-workflow’) contains the workflow layer and, after running the checkout script, the code and scripts for the analysis, forecast, and post-processing components. Any non-workflow component is known as a sub-module. All of the sub-modules of the system reside in their respective repositories on either NWS Virtual Lab server or GitHub.
-
-The diagram below provides a depiction of how the various components of the system connect to work together via their respective repositories. The global-workflow sub-modules are obtained by running the checkout script found under the /sorc folder.
-
-Additional utilities, codes, and scripts used by the system also reside in the workflow repo.
+The Global Workflow repository (‘global-workflow’) contains the workflow layer and, after running the checkout script, the code and scripts for the analysis, forecast, and post-processing components. Any non-workflow component is known as a sub-module. All of the sub-modules of the system reside in their respective repositories on either NWS Virtual Lab server or GitHub. The global-workflow sub-modules are obtained by running the checkout script found under the /sorc folder. Additional utilities, codes, and scripts used by the system also reside in the workflow repo.
 
 # Component repositories
 
