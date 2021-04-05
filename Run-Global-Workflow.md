@@ -32,21 +32,3 @@
   * [free-forecast](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output#free-forecast)
   * [cycled](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output#cycled)
 * [Common errors, known issues, and their solutions](https://github.com/NOAA-EMC/global-workflow/wiki/Common-errors,-known-issues,-and-their-solutions)
-
-***
-
-# Clone and build global-workflow
-
-This section will provide details on cloning, building, linking, setting up, and running the global-workflow with the ROCOTO workflow manager.
-
-## Quick instructions
-
-Quick clone/build/link instructions (more detailed instructions below):
-
-```
-> git clone https://github.com/NOAA-EMC/global-workflow.git
-> cd global-workflow/sorc
-> sh checkout.sh
-> sh build_all.sh
-> sh link_fv3gfs.sh emc [dell][cray][hera]
-```
