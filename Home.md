@@ -23,15 +23,4 @@ See the ["Development of global-workflow"](https://github.com/NOAA-EMC/global-wo
 
 ## How to use global-workflow to run the GFS:
 
-* [GFS Components](https://github.com/NOAA-EMC/global-workflow/wiki/Global-Workflow-Components)
-* [GFS System Jobs](https://github.com/NOAA-EMC/global-workflow/wiki/Global-Workflow-System-Jobs)
-* [HPC Settings & Helpdesks](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings-&-Help)
-* [Set up and run the GFS](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow)
-  * [Clone and build](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#clone-and-build-global-workflow)
-  * [Prepare initial conditions](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#prepare-initial-conditions)
-  * [Run setup scripts to generate experiment](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#run-setup-scripts-to-generate-experiment)
-  * [Start the run](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#start-the-run)
-  * [Monitor the run](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#monitor-your-rocoto-based-run)
-  * [View experiment output](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#view-experiment-output)
-  * [Common errors, known issues, and their solutions](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#common-errors-known-issues-and-their-solutions)
-* [Plotting Output](https://github.com/NOAA-EMC/global-workflow/wiki/Plotting-output)
+See the [Run Global-Workflow](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow) page or sidebar links for information on setting up and running the GFS model via global-workflow.
