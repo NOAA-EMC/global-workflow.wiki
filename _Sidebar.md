@@ -10,3 +10,4 @@
     * [Run setup scripts to generate experiment](https://github.com/NOAA-EMC/global-workflow/wiki/Run-setup-scripts-to-generate-experiment)
     * [Configure your run](https://github.com/NOAA-EMC/global-workflow/wiki/Configure-your-run)
     * [Start your run](https://github.com/NOAA-EMC/global-workflow/wiki/Start-your-run)
+    * [Monitor your rocoto based run](https://github.com/NOAA-EMC/global-workflow/wiki/Monitor-your-rocoto-based-run)
