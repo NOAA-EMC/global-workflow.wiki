@@ -32,7 +32,7 @@ Downstream jobs (e.g. awips, gempak, etc.) are not included in the diagram. Thos
 | eupd | Perform EnKF update (i.e., generate ensemble member analyses). |
 | fcst | Runs the forecast (with or without one-way waves). |
 | gldas | Runs the Global Land Data Assimilation System (GLDAS). |
-| metp* | Runs MET/METplus verification via EMC_verif-global. |
+| metpN | Runs MET/METplus verification via EMC_verif-global. |
 | prep | Runs the data preprocessing prior to the analysis (storm relocation if needed and generation of prepbufr file). |
 | post | Runs the post processor. |
 | vrfy | Runs the verification tasks. |
