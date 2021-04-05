@@ -1,11 +1,11 @@
 **Sections:**
 
 * [Obtain restricted data access](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings-&-Help#restricted-data-access)
-* [Clone and build global-workflow](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#clone-and-build-global-workflow)
-  * [Quick instructions](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#quick-instructions)
-  * [1) Clone workflow and component repositories](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#1-clone-workflow-and-component-repositories)
-  * [2) Build components](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#2-build-components)
-  * [3) Link components](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#3-link-components)
+* [Clone and build global-workflow](https://github.com/NOAA-EMC/global-workflow/wiki/Clone-and-build-global-workflow)
+  * [Quick instructions](https://github.com/NOAA-EMC/global-workflow/wiki/Clone-and-build-global-workflow#quick-instructions)
+  * [1) Clone workflow and component repositories](https://github.com/NOAA-EMC/global-workflow/wiki/Clone-and-build-global-workflow#1-clone-workflow-and-component-repositories)
+  * [2) Build components](https://github.com/NOAA-EMC/global-workflow/wiki/Clone-and-build-global-workflow#2-build-components)
+  * [3) Link components](https://github.com/NOAA-EMC/global-workflow/wiki/Clone-and-build-global-workflow#3-link-components)
 * [Prepare initial conditions](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#prepare-initial-conditions)
   * [Cold starts](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#cold-starts)
   * [Warm starts (from production)](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow#warm-starts-from-production)
