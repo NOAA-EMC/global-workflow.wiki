@@ -7,3 +7,4 @@
 * [Run Global-Workflow](https://github.com/NOAA-EMC/global-workflow/wiki/Run-Global-Workflow)
     * [Clone and build](https://github.com/NOAA-EMC/global-workflow/wiki/Clone-and-build-global-workflow)
     * [Prepare initial conditions](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions)
+    * [Run setup scripts to generate experiment](https://github.com/NOAA-EMC/global-workflow/wiki/Run-setup-scripts-to-generate-experiment)
