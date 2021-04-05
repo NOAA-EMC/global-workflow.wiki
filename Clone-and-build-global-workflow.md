@@ -1,5 +1,3 @@
-# Clone and build global-workflow
-
 This section will provide details on cloning and building the global-workflow on supported NOAA HPCs.
 
 ## Quick instructions
