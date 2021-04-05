@@ -5,6 +5,7 @@ Global Workflow experiments employ the global model parallel sequencing (shown b
 As with the operational system, the gdas provides the guess fields for the gfs. The gdas runs for each cycle (00, 06, 12, and 18 UTC), however, to save time and space in experiments the gfs (right side of the diagram) is initially setup to run for only the 00 UTC cycle. (See the "run GFS this cycle?" portion of the diagram) The option to run the GFS for all four cycles is available (see gfs_cyc variable in configuration file).
 
 An experimental run is different from operations in the following ways:
+* Workflow manager: operations utilizes [ecFlow](https://www.ecmwf.int/en/learning/training/introduction-ecmwf-job-scheduler-ecflow), while development currently utilizes [ROCOTO](https://github.com/christopherwharrop/rocoto/wiki/documentation)
 * Dump step is not run as it has already been completed during the real-time production runs and dump data is available in the global dump archive on supported machines.
 * Addition steps in experimental mode:
   * verification (vrfy)
