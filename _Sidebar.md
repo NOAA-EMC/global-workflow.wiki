@@ -12,3 +12,4 @@
     * [Start your run](https://github.com/NOAA-EMC/global-workflow/wiki/Start-your-run)
     * [Monitor your rocoto based run](https://github.com/NOAA-EMC/global-workflow/wiki/Monitor-your-rocoto-based-run)
     * [View your experiment output](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output)
+    * [Common errors, known issues, and their solutions](https://github.com/NOAA-EMC/global-workflow/wiki/Common-errors,-known-issues,-and-their-solutions)
