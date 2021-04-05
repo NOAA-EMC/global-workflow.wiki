@@ -35,7 +35,7 @@ Downstream jobs (e.g. awips, gempak, etc.) are not included in the diagram. Thos
 | gldas | Runs the Global Land Data Assimilation System (GLDAS). |
 | metpN | Runs MET/METplus verification via EMC_verif-global. |
 | prep | Runs the data preprocessing prior to the analysis (storm relocation if needed and generation of prepbufr file). |
-| post | Runs the post processor. |
+| postN | Runs the post processor. |
 | vrfy | Runs the verification tasks. |
 | waveinit | Runs wave initialization step. |
 | waveprep | Runs wave prep step. |
