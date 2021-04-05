@@ -29,8 +29,8 @@
   * [Use rocoto commands on the command line](https://github.com/NOAA-EMC/global-workflow/wiki/Monitor-your-rocoto-based-run#use-rocoto-commands-on-the-command-line)
   * [Use the rocoto viewer](https://github.com/NOAA-EMC/global-workflow/wiki/Monitor-your-rocoto-based-run#use-rocoto-viewer)
 * [View experiment output](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output)
-  * [free-forecast](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output#free-forecast-1)
-  * [cycled](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output#cycled-1)
+  * [free-forecast](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output#free-forecast)
+  * [cycled](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output#cycled)
 * [Common errors, known issues, and their solutions](https://github.com/NOAA-EMC/global-workflow/wiki/Common-errors,-known-issues,-and-their-solutions)
 
 ***
