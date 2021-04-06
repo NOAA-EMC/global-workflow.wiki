@@ -2,7 +2,12 @@ The global-workflow configs contain default settings that match operations. User
 
 | Switch | What | Default | Adjusts XML | Details |
 | ---------|-----|-------|-----|:-------:|
-| RUN_CCPP | Run CCPP | NO | NO | [Click for further instructions on running CCPP](https://docs.google.com/document/d/13cyw96UJGcb6-grhBVaq8lONo6ARDGhS3BZQUbmuEmM/edit)|
+| EXP_WARM_START | Is experiment starting warm (.true.) or cold (.false)? | .false. | NO | Impacts IAU settings for initial cycle. Can also be set when running setup_expy[_fcstonly].py script with --start flag (e.g. --start warm) |
+| RUN_CCPP | Run CCPP | NO | NO | Set desired suite for CCPP_SUITE variable. [Click for further instructions on running CCPP](https://docs.google.com/document/d/13cyw96UJGcb6-grhBVaq8lONo6ARDGhS3BZQUbmuEmM/edit)|
+| QUILTING | Use I/O quilting | .true. | NO | If .true., choose OUTPUT_GRID as cubed_sphere_grid in netcdf or gaussian_grid |
+| OUTPUT_GRID | Output grid type | gaussian_grid | NO | If gaussian_grid, set OUTPUT_FILE for nemsio or netcdf |
+| OUTPUT_FILE | Output file type | netcdf | NO | GFSv16 uses netcdf, GFSv15 used nemsio, recommend netcdf |
+| WRITE_DOPOST | Run inline post | .true. | NO | If .true., produces master post output in forecast job |
 | DO_BUFRSND | Run job to produce BUFR sounding products | NO | YES | downstream processing |
 | DO_GEMPAK | Run job to produce GEMPAK products | NO | YES | downstream processing, ops only |
 | DO_AWIPS | Run jobs to produce AWIPS products | NO | YES | downstream processing, ops only |
