@@ -1,4 +1,4 @@
-The global-workflow configs contain default settings that match operations. Users wishing to run with different settings should adjust their $EXPDIR configs and then rerun the setup_workflow[_fcstonly].py script. Some configuration settings/switches change the workflow/xml ("Adjusts XML" column value is "YES").
+The global-workflow configs contain default settings that match operations. Users wishing to run with different settings should adjust their $EXPDIR configs and then rerun the setup_workflow[_fcstonly].py script since some configuration settings/switches change the workflow/xml ("Adjusts XML" column value is "YES").
 
 | Switch | What | Default | Adjusts XML | More Details |
 | ---------|-----|-------|-----|:-------:|
