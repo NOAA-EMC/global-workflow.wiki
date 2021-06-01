@@ -17,6 +17,8 @@ NOAA employees and affiliates can join the glopara-announce listserv to get upda
 
 https://www.lstsrv.ncep.noaa.gov/mailman/listinfo/ncep.list.emc.glopara-announce
 
+Additionally, users should adjust their "Watch" settings for this repo so they receive notifications as they'd like to. Find the "Watch" or "Unwatch" button towards the top right of this page and click it to adjust how you watch this repo.
+
 ## How to develop global-workflow:
 
 See the ["Development of global-workflow"](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-global-workflow) section.
