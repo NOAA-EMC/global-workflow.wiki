@@ -40,16 +40,16 @@ Users on machines without HPSS access (e.g. Orion) need to perform the getic ste
 
 Note for table: yy=year; mm=month; dd=day; hh=cycle
 
-Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh${yy}/${yy}${mm}/${yy}${mm}${dd}/
+Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh`yy`/`yymm`/`yymmdd`/
 
 | Source | Files | Tarball name | Where in ROTDIR |
 | :----------:|:-------------:|:-------------:|:-------------------:|
-| v12 ops | gfs.t${hh}z.sanl<br>gfs.t${hh}z.sfcanl | com_gfs_prod_gfs.${yy}${mm}${dd}${hh}.anl.tar | gfs.${yy}${mm}${dd}/${hh} |
-| v13 ops | gfs.t${hh}z.sanl<br>gfs.t${hh}z.sfcanl | com2_gfs_prod_gfs.${yy}${mm}${dd}${hh}.anl.tar | gfs.${yy}${mm}${dd}/${hh} |
-| v14 ops | gfs.t${hh}z.atmanl.nemsio<br>gfs.t${hh}z.sfcanl.nemsio | gpfs_hps_nco_ops_com_gfs_prod_gfs.${yy}${mm}${dd}${hh}.anl.tar | gfs.${yy}${mm}${dd}/${hh} |
-| v15 ops pre-2020022600 | gfs.t${hh}z.atmanl.nemsio<br>gfs.t${hh}z.sfcanl.nemsio| gpfs_dell1_nco_ops_com_gfs_prod_gfs.${yy}${mm}${dd}_${hh}.gfs_nemsioa.tar | gfs.${yy}${mm}${dd}/${hh}|
-| v15 ops | gfs.t${hh}z.atmanl.nemsio<br>gfs.t${hh}z.sfcanl.nemsio| com_gfs_prod_gfs.${yy}${mm}${dd}_${hh}.gfs_nemsioa.tar | gfs.${yy}${mm}${dd}/${hh}|
-| v16 ops | gfs.t${hh}z.atmanl.nc<br>gfs.t${hh}z.sfcanl.nc| com_gfs_prod_gfs.${yy}${mm}${dd}_${hh}.gfs_nca.tar| gfs.${yy}${mm}${dd}/${hh}/atmos|
+| v12 ops | gfs.t`hh`z.sanl<br>gfs.t`hh`z.sfcanl | com_gfs_prod_gfs.`yymmddhh`.anl.tar | gfs.`yymmdd`/`hh` |
+| v13 ops | gfs.t`hh`z.sanl<br>gfs.t`hh`z.sfcanl | com2_gfs_prod_gfs.`yymmddhh`.anl.tar | gfs.`yymmdd`/`hh` |
+| v14 ops | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio | gpfs_hps_nco_ops_com_gfs_prod_gfs.`yymmddhh`.anl.tar | gfs.`yymmdd`/`hh` |
+| v15 ops pre-2020022600 | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio| gpfs_dell1_nco_ops_com_gfs_prod_gfs.`yymmdd`_`hh`.gfs_nemsioa.tar | gfs.`yymmdd`/`hh`|
+| v15 ops | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio| com_gfs_prod_gfs.`yymmdd`_`hh`.gfs_nemsioa.tar | gfs.`yymmdd`/`hh`|
+| v16 ops | gfs.t`hh`z.atmanl.nc<br>gfs.t`hh`z.sfcanl.nc| com_gfs_prod_gfs.`yymmdd`_`hh`.gfs_nca.tar| gfs.`yymmdd`/`hh`/atmos|
 
 # Manual Generation
 
