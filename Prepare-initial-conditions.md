@@ -277,13 +277,13 @@ Recent pre-implementation parallel series was for GFS v16 (implemented March 202
 
 ### GFSv16 (March 2021) Pre-Implementation Parallel HPSS Locations
 
-| Time Period | Parallel Name | Archive Location on HPSS<br>(/NCEPDEV/emc-global/5year/emc.glopara/WCOSS_D/gfsv16/...) |
+| Time Period | Parallel Name | Archive Location on HPSS |
 | :----------:|:-------------:|:-------------------:|
-| 2019050106 ~ 2019060100 | v16retro0e | .../v16retro0e/`yymmddhh` |
-| 2019060106 ~ 2019083118 | v16retro1e | .../v16retro1e/`yymmddhh` |
-| 2019090100 ~ 2019110918 | v16retro2e | .../v16retro2e/`yymmddhh` |
-| 2019111000 ~ 2020122200 | v16rt2 | .../v16rt2/`yymmddhh` |
-| 2020122206 ~ implementation | v16rt2n | .../v16rt2n/`yymmddhh` |
+| 2019050106 ~ 2019060100 | v16retro0e | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_D/gfsv16/v16retro0e/`yymmddhh` |
+| 2019060106 ~ 2019083118 | v16retro1e | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_D/gfsv16/v16retro1e/`yymmddhh` |
+| 2019090100 ~ 2019110918 | v16retro2e | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_D/gfsv16/v16retro2e/`yymmddhh` |
+| 2019111000 ~ 2020122200 | v16rt2 | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_D/gfsv16/v16rt2/`yymmddhh` |
+| 2020122206 ~ implementation | v16rt2n | /NCEPDEV/emc-global/5year/emc.glopara/WCOSS_D/gfsv16/v16rt2n/`yymmddhh` |
 
 ### GFSv15 (Q2FY19) Pre-Implementation Parallel HPSS Locations
 
