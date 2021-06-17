@@ -52,7 +52,7 @@ Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh`
 | v16 ops | gfs.t`hh`z.atmanl.nc<br>gfs.t`hh`z.sfcanl.nc| com_gfs_prod_gfs.`yymmdd`_`hh`.gfs_nca.tar| gfs.`yymmdd`/`hh`/atmos|
 | v16 retro | gfs.t`hh`z.atmanl.nc<br>gfs.t`hh`z.sfcanl.nc| gfs_netcdfa.tar* | gfs.`yymmdd`/`hh`/atmos|
 
-*For HPSS path, see [retrospective table in pre-production parallel section below](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#warm-starts-from-pre-production-parallels)
+*For HPSS path, see [retrospective table in pre-production parallel section below](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#gfsv16-march-2021-pre-implementation-parallel-hpss-locations)
 
 # Manual Generation
 
