@@ -258,12 +258,12 @@ hpsstar get /NCEPPROD/hpssprod/runhistory/rh2019/201909/20190908/gpfs_dell1_nco_
 
 ## Warm starts (from pre-production parallels)
 
-Recent pre-implementation parallel series was for GFS v15 (Q2FY19):
+Recent pre-implementation parallel series was for GFS v16 (implemented March 2021). For the prior v15 (Q2FY19) see an additional table below.
 
 * **What resolution are warm-starts available for?** Warm-start ICs are saved at the resolution the model was run at (C768/C384) and can only be used to run at the same resolution combination. If you need to run a different resolution you will need to make your own cold-start ICs. See cold start section above.
 * **What dates have warm-start files saved?** Unfortunately the frequency changed enough during the runs that it’s not easy to provide a definitive list easily.
 * **What files?** All warm-starts are saved in separate tarballs which include “restart” in the name. You need to pull the entirety of each tarball, all files included in the restart tarballs are needed.
-* **Where are these tarballs?** See below for the location on HPSS for each Q2FY19 pre-implementation parallel.
+* **Where are these tarballs?** See below for the location on HPSS for each v16 pre-implementation parallel.
 * **What tarballs do I need to grab for my experiment?** Tarballs from two cycles are required. The tarballs are listed below, where $CDATE is your starting cycle and $GDATE is one cycle prior.
   * Free-forecast:
     * ../$CDATE/gfs_restarta.tar
@@ -274,6 +274,18 @@ Recent pre-implementation parallel series was for GFS v15 (Q2FY19):
     * ../$GDATE/gdas_restartb.tar
     * ../$GDATE/enkfgdas_restartb_grp##.tar (where ## is 01 through 08) (note, older tarballs may include a period between enkf and gdas: "enkf.gdas")
 * **Where do I put the warm-start initial conditions?** Extraction should occur right inside your COMROT. You may need to rename the enkf folder (enkf.gdas.$PDY -> enkfgdas.$PDY).
+
+### GFSv16 (March 2021) Pre-Implementation Parallel HPSS Locations
+
+| Time Period | Parallel Name | Archive Location on HPSS<br>(/NCEPDEV/emc-global/5year/emc.glopara/WCOSS_D/gfsv16/...) |
+| :----------:|:-------------:|:-------------------:|
+| 2019050106 ~ 2019060100 | v16retro0e | .../v16retro0e/`yymmddhh` |
+| 2019060106 ~ 2019083118 | v16retro1e | .../v16retro1e/`yymmddhh` |
+| 2019090100 ~ 2019110918 | v16retro2e | .../v16retro2e/`yymmddhh` |
+| 2019111000 ~ 2020122200 | v16rt2 | .../v16rt2/`yymmddhh` |
+| 2020122206 ~ implementation | v16rt2n | .../v16rt2n/`yymmddhh` |
+
+### GFSv15 (Q2FY19) Pre-Implementation Parallel HPSS Locations
 
 | Time Period | Parallel Name | Archive Location on HPSS<br>(/NCEPDEV/emc-global/5year/...) |
 | :----------:|:-------------:|:-------------------:|
