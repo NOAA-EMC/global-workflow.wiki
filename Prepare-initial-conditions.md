@@ -1,3 +1,13 @@
+Sections:
+
+* [Automated generation](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#automated-generation)
+* [Manual generation](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#manual-generation)
+  * [Cold starts](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#cold-starts)
+  * [Warm starts (from production)](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#warm-starts-from-production)
+  * [Warm starts (from pre-production parallels)](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#warm-starts-from-pre-production-parallels)
+
+***
+
 There are two types of initial conditions for the global-workflow:
 1. Warm start: these ICs are taken directly from either the GFS in production or an experiment "warmed" up (at least one cycle in).
 2. Cold start: any ICs converted to a new resolution or grid (e.g. GSM-GFS -> FV3GFS). These ICs are often prepared by chgres_cube (change resolution utility).
