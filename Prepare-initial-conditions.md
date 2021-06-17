@@ -14,7 +14,21 @@ Resolutions:
 * C1152 ≈ 9km
 * C3072 ≈ 3km
 
-Fully tested/supported resolutions in global-workflow: C192, C384, C768
+Supported resolutions in global-workflow: C48, C96, C192, C384, C768
+
+# Automated Generation
+
+## Cycled mode
+
+Not yet supported. See Manual Generation section below for how to create your ICs yourself (outside of workflow).
+
+## Free-forecast mode
+
+Free-forecast mode in global-workflow includes getic and init jobs for gfs suite, which pull, process, and produce initial conditions for your experiment. Users on machines without HPSS access (e.g. Orion) need to perform the getic step manually and stage inputs for the init job. Needed files for init are:
+
+
+
+# Manual Generation
 
 ## Cold starts
 
