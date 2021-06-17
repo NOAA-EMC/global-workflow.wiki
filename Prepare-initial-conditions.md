@@ -36,7 +36,7 @@ Not yet supported. See Manual Generation section below for how to create your IC
 
 Free-forecast mode in global-workflow includes getic and init jobs for the gfs suite. The getic job pulls inputs for chgres_cube (init job) or warm start ICs into your ROTDIR/COMROT. The init job then ingests those files to produce initial conditions for your experiment. 
 
-Users on machines without HPSS access (e.g. Orion) need to perform the getic step manually and stage inputs for the init job. Needed files for init, and where to place them in your ROTDIR, are:
+Users on machines without HPSS access (e.g. Orion) need to perform the getic step manually and stage inputs for the init job. The table below lists the needed files for init and where to place them in your ROTDIR.
 
 Note for table: yy=year; mm=month; dd=day; hh=cycle
 
