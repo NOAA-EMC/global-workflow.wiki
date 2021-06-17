@@ -3,6 +3,7 @@ The global-workflow configs contain default settings that match operations. User
 | Switch | What | Default | Adjusts XML | More Details |
 | ---------|-----|-------|-----|:-------:|
 | EXP_WARM_START | Is experiment starting warm (.true.) or cold (.false)? | .false. | NO | Impacts IAU settings for initial cycle. Can also be set when running setup_expy[_fcstonly].py script with --start flag (e.g. --start warm) |
+| RETRO | Use retrospective parallel for ICs | NO | NO | Default of NO will tell getic job to pull from production tapes.|
 | RUN_CCPP | Run CCPP | NO | NO | If YES, set desired suite for CCPP_SUITE variable. CCPP will become default soon, variable may be removed. [Click for further instructions on running CCPP](https://docs.google.com/document/d/13cyw96UJGcb6-grhBVaq8lONo6ARDGhS3BZQUbmuEmM/edit)|
 | QUILTING | Use I/O quilting | .true. | NO | If .true., choose OUTPUT_GRID as cubed_sphere_grid in netcdf or gaussian_grid |
 | OUTPUT_GRID | Output grid type | gaussian_grid | NO | If gaussian_grid, set OUTPUT_FILE for nemsio or netcdf |
