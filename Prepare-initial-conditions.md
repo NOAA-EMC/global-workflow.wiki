@@ -34,7 +34,9 @@ Not yet supported. See Manual Generation section below for how to create your IC
 
 ## Free-forecast mode
 
-Free-forecast mode in global-workflow includes getic and init jobs for gfs suite, which pull, process, and produce initial conditions for your experiment. Users on machines without HPSS access (e.g. Orion) need to perform the getic step manually and stage inputs for the init job. Needed files for init, and where to place them in your ROTDIR, are:
+Free-forecast mode in global-workflow includes getic and init jobs for the gfs suite. The getic job pulls inputs for chgres_cube (init job) or warm start ICs into your ROTDIR/COMROT. The init job then ingests those files to produce initial conditions for your experiment. 
+
+Users on machines without HPSS access (e.g. Orion) need to perform the getic step manually and stage inputs for the init job. Needed files for init, and where to place them in your ROTDIR, are:
 
 Note for table: yy=year; mm=month; dd=day; hh=cycle
 
@@ -48,7 +50,6 @@ Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh$
 | v15 ops pre-2020022600 | gfs.t${hh}z.atmanl.nemsio<br>gfs.t${hh}z.sfcanl.nemsio| gpfs_dell1_nco_ops_com_gfs_prod_gfs.${yy}${mm}${dd}_${hh}.gfs_nemsioa.tar | gfs.${yy}${mm}${dd}/${hh}|
 | v15 ops | gfs.t${hh}z.atmanl.nemsio<br>gfs.t${hh}z.sfcanl.nemsio| com_gfs_prod_gfs.${yy}${mm}${dd}_${hh}.gfs_nemsioa.tar | gfs.${yy}${mm}${dd}/${hh}|
 | v16 ops | gfs.t${hh}z.atmanl.nc<br>gfs.t${hh}z.sfcanl.nc| com_gfs_prod_gfs.${yy}${mm}${dd}_${hh}.gfs_nca.tar| gfs.${yy}${mm}${dd}/${hh}/atmos|
-
 
 # Manual Generation
 
