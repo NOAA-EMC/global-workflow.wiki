@@ -112,7 +112,7 @@ In the config you will have defined an output folder called $OUTDIR. The convert
 
 #### Report bugs:
 
-This is a preliminary version of the new chgres_cube code/scripts. Please report bugs to George Gayno (george.gayno@noaa.gov) and Kate Friedman (kate.friedman@noaa.gov).
+Please report bugs to George Gayno (george.gayno@noaa.gov) and Kate Friedman (kate.friedman@noaa.gov).
 
 ## Warm starts (from production)
 
