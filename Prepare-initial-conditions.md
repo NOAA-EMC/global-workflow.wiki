@@ -38,19 +38,19 @@ Free-forecast mode in global-workflow includes getic and init jobs for the gfs s
 
 Users on machines without HPSS access (e.g. Orion) need to perform the getic step manually and stage inputs for the init job. The table below lists the needed files for init and where to place them in your ROTDIR.
 
-Note for table: yy=year; mm=month; dd=day; hh=cycle
+Note for table: yyyy=year; mm=month; dd=day; hh=cycle
 
-Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh`yy`/`yymm`/`yymmdd`/
+Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh`yyyy`/`yyyymm`/`yyyymmdd`/
 
 | Source | Files | Tarball name | Where in ROTDIR |
 | :----------:|:-------------:|:-------------:|:-------------------:|
-| v12 ops | gfs.t`hh`z.sanl<br>gfs.t`hh`z.sfcanl | com_gfs_prod_gfs.`yymmddhh`.anl.tar | gfs.`yymmdd`/`hh` |
-| v13 ops | gfs.t`hh`z.sanl<br>gfs.t`hh`z.sfcanl | com2_gfs_prod_gfs.`yymmddhh`.anl.tar | gfs.`yymmdd`/`hh` |
-| v14 ops | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio | gpfs_hps_nco_ops_com_gfs_prod_gfs.`yymmddhh`.anl.tar | gfs.`yymmdd`/`hh` |
-| v15 ops pre-2020022600 | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio| gpfs_dell1_nco_ops_com_gfs_prod_gfs.`yymmdd`_`hh`.gfs_nemsioa.tar | gfs.`yymmdd`/`hh`|
-| v15 ops | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio| com_gfs_prod_gfs.`yymmdd`_`hh`.gfs_nemsioa.tar | gfs.`yymmdd`/`hh`|
-| v16 ops | gfs.t`hh`z.atmanl.nc<br>gfs.t`hh`z.sfcanl.nc| com_gfs_prod_gfs.`yymmdd`_`hh`.gfs_nca.tar| gfs.`yymmdd`/`hh`/atmos|
-| v16 retro | gfs.t`hh`z.atmanl.nc<br>gfs.t`hh`z.sfcanl.nc| gfs_netcdfa.tar* | gfs.`yymmdd`/`hh`/atmos|
+| v12 ops | gfs.t`hh`z.sanl<br>gfs.t`hh`z.sfcanl | com_gfs_prod_gfs.`yyyymmddhh`.anl.tar | gfs.`yyyymmdd`/`hh` |
+| v13 ops | gfs.t`hh`z.sanl<br>gfs.t`hh`z.sfcanl | com2_gfs_prod_gfs.`yyyymmddhh`.anl.tar | gfs.`yyyymmdd`/`hh` |
+| v14 ops | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio | gpfs_hps_nco_ops_com_gfs_prod_gfs.`yyyymmddhh`.anl.tar | gfs.`yyyymmdd`/`hh` |
+| v15 ops pre-2020022600 | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio| gpfs_dell1_nco_ops_com_gfs_prod_gfs.`yyyymmdd`_`hh`.gfs_nemsioa.tar | gfs.`yyyymmdd`/`hh`|
+| v15 ops | gfs.t`hh`z.atmanl.nemsio<br>gfs.t`hh`z.sfcanl.nemsio| com_gfs_prod_gfs.`yyyymmdd`_`hh`.gfs_nemsioa.tar | gfs.`yyyymmdd`/`hh`|
+| v16 ops | gfs.t`hh`z.atmanl.nc<br>gfs.t`hh`z.sfcanl.nc| com_gfs_prod_gfs.`yyyymmdd`_`hh`.gfs_nca.tar| gfs.`yyyymmdd`/`hh`/atmos|
+| v16 retro | gfs.t`hh`z.atmanl.nc<br>gfs.t`hh`z.sfcanl.nc| gfs_netcdfa.tar* | gfs.`yyyymmdd`/`hh`/atmos|
 
 *For HPSS path, see [retrospective table in pre-production parallel section below](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#gfsv16-march-2021-pre-implementation-parallel-hpss-locations)
 
