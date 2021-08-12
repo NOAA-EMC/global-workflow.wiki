@@ -24,7 +24,9 @@ You'll now have a "logs" folder in both your COMROT and EXPDIR. The EXPDIR log f
 
 ## Set up your experiment cron
 
-### HPCs with access to directly edit your crontab files (WCOSS-Cray, Hera, Jet)
+### HPCs with access to directly edit your crontab files (WCOSS-Cray, Hera, Jet, Orion)
+
+Note: Orion currently only supports cron on Orion-login-1. Cron support for other login nodes is coming in the future.
 
 `
 crontab -e
