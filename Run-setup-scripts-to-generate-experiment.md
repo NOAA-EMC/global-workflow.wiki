@@ -53,6 +53,10 @@ Some of those variables will be found within a machine-specific if-block so make
 
 Now is also the time to change any other variables/settings you wish to change in config.base or other configs. _Do that now._ Once done making changes to the configs in your EXPDIR go back to your clone to run the second setup script.
 
+See the following section of this wiki for more information on configuring your run:
+
+https://github.com/NOAA-EMC/global-workflow/wiki/Configure-your-run
+
 ### 3) Run workflow generator script (creates ROCOTO xml in EXPDIR)
 
 ```
@@ -161,6 +165,10 @@ Go to your EXPDIR and check/change the following variables within your config.ba
 Some of those variables will be found within a machine-specific if-block so make sure to change the correct ones for the machine you'll be running on.
 
 Now is also the time to change any other variables/settings you wish to change in config.base or other configs. _Do that now._ Once done making changes to the configs in your EXPDIR go back to your clone to run the second setup script.
+
+See the following section of this wiki for more information on configuring your run:
+
+https://github.com/NOAA-EMC/global-workflow/wiki/Configure-your-run
 
 ### 3) Run workflow generator script (creates ROCOTO xml in EXPDIR)
 
