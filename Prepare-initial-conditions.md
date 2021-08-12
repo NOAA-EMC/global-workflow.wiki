@@ -81,7 +81,7 @@ cd fix
 sh link_fixdirs.sh emc $MACHINE
 ```
 
-...where $MACHINE is "cray", "dell", "hera", "orion" or "jet".
+...where $MACHINE is "cray", "dell", "hera", "jet", or "orion".
 
 #### Configure your conversion:
 
@@ -98,7 +98,7 @@ Read the doc block at the top of the config and adjust the variables to meet you
 ./driver.$MACHINE.sh
 ```
 
-...where $MACHINE is currently "dell" or "cray" or "hera" or "orion". Additional options will be available as support for other machines expands.
+...where $MACHINE is currently "dell" or "cray" or "hera" or "jet" or "orion". Additional options will be available as support for other machines expands.
 
 90 small jobs will be submitted:
 - 9 jobs to pull inputs off HPSS (1 for deterministic and 8 for the EnKF ensemble members)
