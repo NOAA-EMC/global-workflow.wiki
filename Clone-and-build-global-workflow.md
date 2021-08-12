@@ -9,7 +9,7 @@ Quick clone/build/link instructions (more detailed instructions below):
 > cd global-workflow/sorc
 > sh checkout.sh
 > sh build_all.sh
-> sh link_fv3gfs.sh emc [dell][cray][hera][orion]
+> sh link_fv3gfs.sh emc [dell][cray][hera][jet][orion]
 ```
 
 ## 1) Clone workflow and component repositories
@@ -79,19 +79,6 @@ Under the /sorc folder is a script to build all components called build_all.sh. 
 ```
 > sh build_all.sh
 ```
-
-If you plan to run with the CCPP physics then provide the -c flag to invoke CCPP build options for the FV3 (you must have run checkout.sh -c or recloned your fv3gfs.fd folder with a ufs-weather-model hash that supports the CCPP):
-
-```
-> sh build_all.sh -c
-```
-
-Alternatively, you can rerun build_fv3.sh after changing your fv3gfs.fd folder contents:
-
-```
-> sh build_fv3.sh YES
-```
-(where YES tells it to build with CCPP)
 
 A partial build option is also available via two methods:
 
