@@ -15,7 +15,7 @@ vrfyarch/                      <- contains files related to verification and arc
 enkfgdas.YYYYMMDD/CC/atmos/mem###/   <- contains EnKF inputs/outputs for each cycle and each member
 gdas.YYYYMMDD/CC/atmos               <- contains deterministic gdas inputs/outputs (atmosphere)
 gdas.YYYYMMDD/CC/wave                <- contains deterministic gdas inputs/outputs (wave)
-gfs.YYYYMMDD/CC/atmos                <- contains deterministic long forecast gfs inputs/outputs (atmos)
+gfs.YYYYMMDD/CC/atmos                <- contains deterministic long forecast gfs inputs/outputs (atmosphere)
 gfs.YYYYMMDD/CC/wave                 <- contains deterministic long forecast gfs inputs/outputs (wave)
 logs/                                <- logs for each cycle in the run
 vrfyarch/                            <- contains files related to verification and archival
