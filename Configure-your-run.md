@@ -18,5 +18,6 @@ The global-workflow configs contain default settings that match operations. User
 | DO_GEMPAK | Run job to produce GEMPAK products | NO | YES | downstream processing, ops only |
 | DO_AWIPS | Run jobs to produce AWIPS products | NO | YES | downstream processing, ops only |
 | WAFSF | Run jobs to produce WAFS products | NO | YES | downstream processing, ops only |
+| DO_VRFY | Run vrfy job | NO | YES | Whether to include vrfy job (GSI monitoring, tracker, VSDB, fit2obs) |
 | DO_METP | Run METplus jobs | YES | YES | One cycle spinup |
 | DO_VSDB | Run VSDB package | YES | NO | Retiring in GFSv17+ |
