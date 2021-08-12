@@ -58,12 +58,6 @@ Once you have cloned the workflow repository it's time to checkout/clone its com
 > sh checkout.sh
 ```
 
-If wishing to run with the CCPP physics provide the "-c" flag with checkout.sh:
-
-```
-> sh checkout.sh -c
-```
-
 If wishing to run with the operational GTG UPP and WAFS (only for select users) provide the -o flag with checkout.sh:
 
 ```
