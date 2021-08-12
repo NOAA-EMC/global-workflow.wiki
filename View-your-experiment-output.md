@@ -17,8 +17,8 @@ gdas.YYYYMMDD/CC/atmos               <- contains deterministic gdas inputs/outpu
 gdas.YYYYMMDD/CC/wave                <- contains deterministic gdas inputs/outputs (wave)
 gfs.YYYYMMDD/CC/atmos                <- contains deterministic long forecast gfs inputs/outputs (atmos)
 gfs.YYYYMMDD/CC/wave                 <- contains deterministic long forecast gfs inputs/outputs (wave)
-logs/                          <- logs for each cycle in the run
-vrfyarch/                      <- contains files related to verification and archival
+logs/                                <- logs for each cycle in the run
+vrfyarch/                            <- contains files related to verification and archival
 ```
 
 Here is an example COMROT for a cycled run as it may look several days in (note the archival steps remove older cycle folders as the run progresses):
