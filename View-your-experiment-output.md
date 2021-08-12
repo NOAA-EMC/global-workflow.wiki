@@ -21,7 +21,7 @@ logs/                                <- logs for each cycle in the run
 vrfyarch/                            <- contains files related to verification and archival
 ```
 
-Here is an example COMROT for a cycled run as it may look several days in (note the archival steps remove older cycle folders as the run progresses):
+Here is an example COMROT for a cycled run as it may look several cycles in (note the archival steps remove older cycle folders as the run progresses):
 
 ```
 -bash-4.2$ ll /scratch1/NCEPDEV/stmp4/Joe.Schmo/comrot/testcyc192
