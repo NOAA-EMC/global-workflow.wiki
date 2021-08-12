@@ -100,9 +100,9 @@ Read the doc block at the top of the config and adjust the variables to meet you
 
 ...where $MACHINE is currently "dell" or "cray" or "hera" or "jet" or "orion". Additional options will be available as support for other machines expands.
 
-90 small jobs will be submitted:
-- 9 jobs to pull inputs off HPSS (1 for deterministic and 8 for the EnKF ensemble members)
-- 81 jobs to run chgres (1 for deterministic/hires and 80 for each EnKF ensemble member)
+3 small jobs will be submitted:
+- 1 jobs to pull inputs off HPSS
+- 2 jobs to run chgres_cube (1 for deterministic/hires and 1 for each EnKF ensemble member)
 
 The chgres jobs will have a dependency on the data-pull jobs and will wait to run until all data-pull jobs have completed.
 
