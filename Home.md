@@ -1,7 +1,7 @@
 # Global Workflow 
 ### Superstructure supporting the Finite-Volume on a Cubed-Sphere Global Forecast System (FV3GFS)
 
-**State of develop (HEAD) branch:** ~GFSv16 (with GFSv17+ support starting)
+**State of develop (HEAD) branch:** early GFSv17+ development
 
 **State of operations branch:** GFS v16.1.2.1 (tag: [NCO-v16.1.2.1](https://github.com/NOAA-EMC/global-workflow/releases/tag/NCO-v16.1.2.1))
 
