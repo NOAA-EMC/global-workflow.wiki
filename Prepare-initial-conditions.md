@@ -65,6 +65,7 @@ The new chgres_cube code is available from the UFS_UTILS repository on GitHub (m
 * pre-GFSv14 (GFS-GSM)
 * GFSv14 (GFS-GSM)
 * GFSv15 (FV3GFS)
+* GFSv16 (FV3GFS)
 
 #### Clone UFS_UTILS:
 
