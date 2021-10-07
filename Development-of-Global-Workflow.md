@@ -101,33 +101,33 @@ As development in the main authoritative repository moves forward you will need 
 1. Clone your fork and checkout branch that needs syncing:
 
 ```
-$ git clone https://github.com/JoeSchmo-NOAA/global-workflow.git ./fork
-$ cd fork
-$ git checkout feature/my_new_thing
+git clone https://github.com/JoeSchmo-NOAA/global-workflow.git ./fork
+cd fork
+git checkout feature/my_new_thing
 ```
 
 2. Add upstream info to your clone so it knows where to merge from. The term "upstream" refers to the authoritative repository from which the fork was created.
 
 ```
-$ git remote add upstream https://github.com/NOAA-EMC/global-workflow.git
+git remote add upstream https://github.com/NOAA-EMC/global-workflow.git
 ```
 
 3. Fetch upstream information into clone:
 
 ```
-$ git fetch upstream
+git fetch upstream
 ```
 
 Later on you can update your fork's remote information by doing the following command:
 
 ```
-$ git remote update
+git remote update
 ```
 
 4. Merge upstream feature/other_new_thing into your branch:
 
 ```
-$ git merge upstream/feature/other_new_thing
+git merge upstream/feature/other_new_thing
 ```
 
 5. Resolve any conflicts and perform any needed "add"s or "commit"s for conflict resolution. 
@@ -135,7 +135,7 @@ $ git merge upstream/feature/other_new_thing
 6. Push the merged copy back up to your fork (origin):
 
 ```
-$ git push origin feature/my_new_thing
+git push origin feature/my_new_thing
 ```
 
 6. Note the sync in the GitHub issue tracking your work.
@@ -145,5 +145,5 @@ Done!
 Moving forward you'll want to perform the "remote update" command regularly to update the metadata for the remote/upstream repository in your fork (e.g. pull in metadata for branches made in auth repo after you forked it):
 
 ```
-$ git remote update
+git remote update
 ```
