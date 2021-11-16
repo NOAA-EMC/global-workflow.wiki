@@ -32,7 +32,7 @@ Supported resolutions in global-workflow: C48, C96, C192, C384, C768
 
 Not yet supported. See Manual Generation section below for how to create your ICs yourself (outside of workflow).
 
-## Free-forecast mode
+## Free-forecast mode (atm-only)
 
 Free-forecast mode in global-workflow includes getic and init jobs for the gfs suite. The getic job pulls inputs for chgres_cube (init job) or warm start ICs into your ROTDIR/COMROT. The init job then ingests those files to produce initial conditions for your experiment. 
 
@@ -53,6 +53,10 @@ Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh`
 | v16 retro | gfs.t`hh`z.atmanl.nc<br>gfs.t`hh`z.sfcanl.nc| gfs_netcdfa.tar* | gfs.`yyyymmdd`/`hh`/atmos|
 
 *For HPSS path, see [retrospective table in pre-production parallel section below](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#gfsv16-march-2021-pre-implementation-parallel-hpss-locations)
+
+## Free-forecast coupled
+
+Coupled initial conditions are currently only generated offline and copied prior to the forecast run. Copies of initial conditions from the prototype runs are currently maintained on Hera, Orion, and WCOSS-Dell and will automatically be used when setting up an experiment as an S2SW app. The locations used are determined by `parm/config/config.coupled_ic`. If you need prototype ICs on another machine, please contact Walter (Walter.Kolczynski@noaa.gov).
 
 # Manual Generation
 
