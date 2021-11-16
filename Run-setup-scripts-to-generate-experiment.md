@@ -16,10 +16,15 @@ Scripts that will be used:
 
 ```
 cd ush/rocoto
-./setup_expt_fcstonly.py --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --res $RES --gfs_cyc $GFS_CYC --comrot $COMROT --expdir $EXPDIR
+./setup_expt_fcstonly.py --app $APP --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --res $RES --gfs_cyc $GFS_CYC --comrot $COMROT --expdir $EXPDIR
 ```
 
 ...where:
+* $APP is the target application, one of:
+  * ATM: atmosphere-only [default]
+  * ATMW: atm-wave
+  * S2S: atm-ocean-ice
+  * S2SW: atm-ocean-ice-wave
 * $PSLOT is the name of your experiment
 * $CONFIGDIR is the path to the /config folder under the copy of the system you're using (i.e. $PATH_TO_CLONE/parm/config/)
 * $IDATE is the initial start date of your run (first cycle CDATE, YYYYMMDDCC)
@@ -29,11 +34,18 @@ cd ush/rocoto
 * $COMROT is the path to your experiment output directory. DO NOT include PSLOT folder at end of path, it’ll be built for you.
 * $EXPDIR is the path to your experiment directory where your configs will be placed and where you will find your workflow monitoring files (i.e. rocoto database and xml file). DO NOT include PSLOT folder at end of path, it will be built for you.
 
-Example:
+Examples:
 
+Atm-only
 ```
 cd ush/rocoto
 ./setup_expt_fcstonly.py --pslot test --configdir /home/Joe.Schmo/git/global-workflow/parm/config --idate 2020010100 --edate 2020010118 --res 384 --gfs_cyc 4 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir
+```
+
+Coupled
+```
+cd ush/rocoto
+./setup_expt_fcstonly.py --app S2SW --pslot coupled_test --configdir ../../parm/config --idate 2013040100 --edate 2013040100 --res 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir 
 ```
 
 ### 2) Set user and experiment settings
@@ -87,6 +99,7 @@ Scripts that will be used:
 cd ush/rocoto
 ./setup_expt.py --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --comrot $COMROT --expdir $EXPDIR [ --icsdir $ICSDIR --resdet $RESDET --resens $RESENS --nens $NENS --gfs_cyc $GFS_CYC ]
 ```
+(Coupling cycled not yet supported)
 
 Example:
 
