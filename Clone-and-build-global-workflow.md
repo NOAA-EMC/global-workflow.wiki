@@ -3,13 +3,21 @@ This section will provide details on cloning and building the global-workflow on
 ## Quick instructions
 
 Quick clone/build/link instructions (more detailed instructions below):
-
 ```
 > git clone https://github.com/NOAA-EMC/global-workflow.git
 > cd global-workflow/sorc
 > sh checkout.sh
 > sh build_all.sh
 > sh link_fv3gfs.sh emc [dell][cray][hera][jet][orion]
+```
+
+For coupled (prototype 7.1 equivilent):
+```
+> git clone https://github.com/NOAA-EMC/global-workflow.git
+> cd global-workflow/sorc
+> sh checkout.sh
+> sh build_all.sh -c
+> sh link_fv3gfs.sh emc [dell][hera][orion] coupled
 ```
 
 ## 1) Clone workflow and component repositories
@@ -71,12 +79,13 @@ Each component cloned via checkout.sh will have a log (checkout-COMPONENT.log). 
 Under the /sorc folder is a script to build all components called build_all.sh. After running checkout.sh run this script to build all components codes:
 
 ```
-> sh build_all.sh
+> sh build_all.sh [-c]
 ```
+(Use the -c option to compile for coupled UFS)
 
 A partial build option is also available via two methods:
 
-a) modify fv3gfs_build.cfg config file to disable/enable particular builds and then rerun build_all.sh
+a) modify fv3gfs_build.cfg config file to disable/enable particular builds and then rerun build_all.sh (use cpl_build.cfg if using -c)
 
 b) run individual build scripts also available in /sorc folder for each component or group of codes
 
@@ -86,13 +95,16 @@ At runtime the global-workflow needs all pieces in place within the main superst
 
 After running the checkout and build scripts run the link script:
 
-`sh link_fv3gfs.sh $RUN_ENVIR $MACHINE`
+`sh link_fv3gfs.sh $RUN_ENVIR $MACHINE [coupled]`
 
 ...where:
 
 * RUN_ENVIR is either "emc" or "nco". The "nco" option is only used by NCO during installation into production. Users should use the "emc" option otherwise.
 * MACHINE is the HPC/platform/machine you're on. Options are: dell, cray, hera, orion
+* Include `coupled` if linking for the coupled system
 
-Example:
+Examples:
 
 `> sh link_fv3gfs.sh emc hera`
+
+`> sh link_fv3gfs.sh emc orion coupled`
