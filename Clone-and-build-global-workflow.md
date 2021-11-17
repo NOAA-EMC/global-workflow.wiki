@@ -11,7 +11,7 @@ Quick clone/build/link instructions (more detailed instructions below):
 > sh link_fv3gfs.sh emc [dell][cray][hera][jet][orion]
 ```
 
-For coupled (prototype 7.1 equivilent):
+For coupled (prototype 7.2 equivalent without aerosols):
 ```
 > git clone https://github.com/NOAA-EMC/global-workflow.git
 > cd global-workflow/sorc
