@@ -3,9 +3,9 @@ Sections:
 * [Automated generation](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#automated-generation)
 * [Manual generation](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#manual-generation)
   * [Cold starts](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#cold-starts)
-    * [Cycled](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions/_edit#cycled-mode)
-    * [Free forecast atm-only](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions/_edit#free-forecast-mode-atm-only)
-    * [Free forecast coupled](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions/_edit#free-forecast-mode-atm-only) 
+    * [Cycled](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#cycled-mode)
+    * [Free forecast atm-only](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#free-forecast-mode-atm-only)
+    * [Free forecast coupled](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#free-forecast-mode-atm-only) 
   * [Warm starts (from production)](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#warm-starts-from-production)
   * [Warm starts (from pre-production parallels)](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#warm-starts-from-pre-production-parallels)
 
