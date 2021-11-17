@@ -1,8 +1,16 @@
+To run the setup scripts, you need to make sure to have a copy of python3 with numpy available. The easiest way to guarantee this is to load python from the [official hpc-stack installation](https://github.com/NOAA-EMC/hpc-stack/wiki/Official-Installations) for the machine you are on:
+```
+module use <hpc-stack location>
+module load hpc/1.1.0
+module load hpc-intel/18.0.5.274
+module load hpc-intelpython/3.6.8
+```
+
 If running with Rocoto make sure to have a Rocoto module loaded before running setup scripts:
 
-`
+```
 module load rocoto
-`
+```
 
 ## Free-forecast experiment
 
