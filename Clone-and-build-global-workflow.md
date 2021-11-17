@@ -8,7 +8,7 @@ Quick clone/build/link instructions (more detailed instructions below):
 > cd global-workflow/sorc
 > sh checkout.sh
 > sh build_all.sh
-> sh link_fv3gfs.sh emc [dell][cray][hera][jet][orion]
+> sh link_workflow.sh emc [dell][cray][hera][jet][orion]
 ```
 
 For coupled (prototype 7.2 equivalent without aerosols):
@@ -17,7 +17,7 @@ For coupled (prototype 7.2 equivalent without aerosols):
 > cd global-workflow/sorc
 > sh checkout.sh
 > sh build_all.sh -c
-> sh link_fv3gfs.sh emc [dell][hera][orion] coupled
+> sh link_workflow.sh emc [dell][hera][orion] coupled
 ```
 
 ## 1) Clone workflow and component repositories
@@ -95,7 +95,7 @@ At runtime the global-workflow needs all pieces in place within the main superst
 
 After running the checkout and build scripts run the link script:
 
-`sh link_fv3gfs.sh $RUN_ENVIR $MACHINE [coupled]`
+`sh link_workflow.sh $RUN_ENVIR $MACHINE [coupled]`
 
 ...where:
 
@@ -105,6 +105,6 @@ After running the checkout and build scripts run the link script:
 
 Examples:
 
-`> sh link_fv3gfs.sh emc hera`
+`> sh link_workflow.sh emc hera`
 
-`> sh link_fv3gfs.sh emc orion coupled`
+`> sh link_workflow.sh emc orion coupled`
