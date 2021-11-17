@@ -29,7 +29,7 @@ cd ush/rocoto
 * $CONFIGDIR is the path to the /config folder under the copy of the system you're using (i.e. $PATH_TO_CLONE/parm/config/)
 * $IDATE is the initial start date of your run (first cycle CDATE, YYYYMMDDCC)
 * $EDATE is the ending date of your run (YYYYMMDDCC) and is the last cycle that will complete
-* $RES is the resolution of the forecast (i.e. 768 for C768)
+* $RES is the FV3 resolution (i.e. 768 for C768)
 * $GFS_CYC is the forecast frequency (0 = none, 1 = 00z only [default], 2 = 00z & 12z, 4 = all cycles)
 * $COMROT is the path to your experiment output directory. DO NOT include PSLOT folder at end of path, it’ll be built for you.
 * $EXPDIR is the path to your experiment directory where your configs will be placed and where you will find your workflow monitoring files (i.e. rocoto database and xml file). DO NOT include PSLOT folder at end of path, it will be built for you.
@@ -116,8 +116,8 @@ cd ush/rocoto
 * $ICSDIR is the path to the ICs for your run if generated separately. 
 * $COMROT is the path to your experiment output directory. Do not use noscrub space on Cray for COMROT, use ptmp. _DO NOT include PSLOT folder at end of path, it’ll be built for you._
 * $EXPDIR is the path to your experiment directory where your configs will be placed and where you will find your workflow monitoring files (i.e. rocoto database and xml file). DO NOT include PSLOT folder at end of path, it will be built for you.
-* $RESDET is the resolution of the deterministic forecast (i.e. ‘--resdet 768’, optional, default is C384)
-* $RESENS is the resolution of the ensemble (EnKF) forecast (i.e. ‘--resens 384’, optional, default is C192)
+* $RESDET is the FV3 resolution of the deterministic forecast (i.e. ‘--resdet 768’, optional, default is C384)
+* $RESENS is the FV3 resolution of the ensemble (EnKF) forecast (i.e. ‘--resens 384’, optional, default is C192)
 * $NENS is the number of ensemble members (optional, default is 20)
 * $GFS_CYC is the cycle frequency of the long GFS forecast (0 = none, 1 = 00z only [default], 2 = 00z & 12z, 4 = all cycles)
 
