@@ -59,7 +59,7 @@ Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh`
 
 ## Free-forecast coupled
 
-Coupled initial conditions are currently only generated offline and copied prior to the forecast run. Copies of initial conditions from the prototype runs are currently maintained on Hera, Orion, and WCOSS-Dell and will automatically be used when setting up an experiment as an S2SW app. The locations used are determined by `parm/config/config.coupled_ic`. If you need prototype ICs on another machine, please contact Walter (Walter.Kolczynski@noaa.gov).
+Coupled initial conditions are currently only generated offline and copied prior to the forecast run. Prototype initial conditions will automatically be used when setting up an experiment as an S2SW app, there is no need to do anything additional. Copies of initial conditions from the prototype runs are currently maintained on Hera, Orion, and WCOSS-Dell. The locations used are determined by `parm/config/config.coupled_ic`. If you need prototype ICs on another machine, please contact Walter (Walter.Kolczynski@noaa.gov).
 
 # Manual Generation
 
