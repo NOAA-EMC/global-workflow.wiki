@@ -21,7 +21,9 @@ module load hpc-python/3.6.3
 If running with Rocoto make sure to have a Rocoto module loaded before running setup scripts:
 
 Hera: `module load rocoto/1.3.3`
+
 Orion: `module load rocoto/1.3.3`
+
 WCOSS-Dell: `module load rocoto/1.3.0rc2`
 
 ## Free-forecast experiment
