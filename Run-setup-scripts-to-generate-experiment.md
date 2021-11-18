@@ -20,7 +20,10 @@ module load hpc-python/3.6.3
 
 If running with Rocoto make sure to have a Rocoto module loaded before running setup scripts:
 
-Hera: `module load rocoto/1.3.3`
+Hera: 
+```
+module load rocoto/1.3.3
+```
 
 Orion: 
 ```
