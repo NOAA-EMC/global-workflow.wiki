@@ -7,6 +7,14 @@ module load hpc/1.1.0
 module load hpc-intel/18.0.5.274
 module load hpc-intelpython/3.6.8
 ```
+Orion:
+```
+module load python/3.7.5
+```
+WCOSS-Dell:
+```
+module load python/3.6.3
+```
 
 If running with Rocoto make sure to have a Rocoto module loaded before running setup scripts:
 
