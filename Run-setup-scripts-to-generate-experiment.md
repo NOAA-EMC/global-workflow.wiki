@@ -1,6 +1,7 @@
 To run the setup scripts, you need to make sure to have a copy of python3 with numpy available. The easiest way to guarantee this is to load python from the [official hpc-stack installation](https://github.com/NOAA-EMC/hpc-stack/wiki/Official-Installations) for the machine you are on:
+Hera:
 ```
-module use <hpc-stack location>
+module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack
 module load hpc/1.1.0
 module load hpc-intel/18.0.5.274
 module load hpc-intelpython/3.6.8
