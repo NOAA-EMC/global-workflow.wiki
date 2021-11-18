@@ -22,9 +22,17 @@ If running with Rocoto make sure to have a Rocoto module loaded before running s
 
 Hera: `module load rocoto/1.3.3`
 
-Orion: `module load rocoto/1.3.3`
+Orion: 
+```
+module load contrib
+module load rocoto/1.3.3
+```
 
-WCOSS-Dell: `module load rocoto/1.3.0rc2`
+WCOSS-Dell: 
+```
+module use /usrx/local/dev/emc_rocoto/modulefiles
+module load rocoto/1.3.0rc2
+```
 
 ## Free-forecast experiment
 
