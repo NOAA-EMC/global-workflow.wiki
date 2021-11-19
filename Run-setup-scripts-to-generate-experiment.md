@@ -2,10 +2,8 @@ To run the setup scripts, you need to make sure to have a copy of python3 with n
 
 Hera:
 ```
-module use /scratch2/NCEPDEV/nwprod/hpc-stack/libs/hpc-stack/modulefiles/stack
-module load hpc/1.1.0
-module load hpc-intel/18.0.5.274
-module load hpc-intelpython/3.6.8
+module use -a /contrib/miniconda3/modulefiles
+module load miniconda3
 ```
 Orion:
 ```
