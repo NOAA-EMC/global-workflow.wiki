@@ -2,8 +2,8 @@ To run the setup scripts, you need to make sure to have a copy of python3 with n
 
 Hera:
 ```
-module use -a /contrib/miniconda3/modulefiles
-module load miniconda3
+module use -a /contrib/anaconda/modulefiles
+module load anaconda/anaconda3-5.3.1
 ```
 Orion:
 ```
