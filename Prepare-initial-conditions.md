@@ -182,6 +182,25 @@ drwxr-xr-x    2 nwprod    prod           11776 Apr 19 23:44 20210420
 
 The warm starts and other output from production are at C768 deterministic and C384 EnKF. The warm start files must be converted to your desired resolution(s) using chgres_cube if you wish to run a different resolution. If you are running a C768/C384 experiment you can use them as is.
 
+Due to a recent change in the dycore, you may also need an additional offline step to fix the checksum of the NetCDF files for warm start:
+```
+# On RDHPCS
+module load nco/4.9.3
+
+# On WCOSS
+module load ips/18.0.1.16
+module use /gpfs/dell3/usrx/local/dev/modulefiles
+module load NCO/4.7.0
+
+# On WCOSS2
+module load intel/19.1.3.304
+module load nco/4.7.9
+
+# On all
+ncatted -a checksum,,d,, ${RESTARTinp}/${PDY}.${cyc}0000.fv_core.res.tile1.nc ./fv_core.res.tile1.nc
+ncatted -a checksum,,d,, ${RESTARTinp}/${PDY}.${cyc}0000.fv_tracer.res.tile1.nc ./fv_tracer.res.tile1.nc
+```
+
 #### What files should you pull for starting a new experiment with warm starts from production?
 
 That depends on what mode you want to run...free-forecast or cycled. Whichever mode navigate to the top of your COMROT and pull the entirety of the tarball(s) listed below for your mode. The files within the tarball are already in the $CDUMP.$PDY/$CYC folder format expected by the system.
