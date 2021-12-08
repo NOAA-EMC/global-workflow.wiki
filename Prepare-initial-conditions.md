@@ -182,6 +182,8 @@ drwxr-xr-x    2 nwprod    prod           11776 Apr 19 23:44 20210420
 
 The warm starts and other output from production are at C768 deterministic and C384 EnKF. The warm start files must be converted to your desired resolution(s) using chgres_cube if you wish to run a different resolution. If you are running a C768/C384 experiment you can use them as is.
 
+### Fix NetCDF checksum
+
 Due to a recent change in the dycore, you may also need an additional offline step to fix the checksum of the NetCDF files for warm start:
 ```
 # On RDHPCS
@@ -260,6 +262,8 @@ Recent pre-implementation parallel series was for GFS v16 (implemented March 202
     * ../$GDATE/gdas_restartb.tar
     * ../$GDATE/enkfgdas_restartb_grp##.tar (where ## is 01 through 08) (note, older tarballs may include a period between enkf and gdas: "enkf.gdas")
 * **Where do I put the warm-start initial conditions?** Extraction should occur right inside your COMROT. You may need to rename the enkf folder (enkf.gdas.$PDY -> enkfgdas.$PDY).
+
+Due to a recent change in the dycore, you may also need an additional offline step to fix the checksum of the NetCDF files for warm start. See the [fix netcdf checksum section above](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions/_edit#fix-netcdf-checksum).
 
 ### GFSv16 (March 2021) Pre-Implementation Parallel HPSS Locations
 
