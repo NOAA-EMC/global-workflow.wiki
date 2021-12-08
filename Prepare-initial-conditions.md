@@ -263,7 +263,7 @@ Recent pre-implementation parallel series was for GFS v16 (implemented March 202
     * ../$GDATE/enkfgdas_restartb_grp##.tar (where ## is 01 through 08) (note, older tarballs may include a period between enkf and gdas: "enkf.gdas")
 * **Where do I put the warm-start initial conditions?** Extraction should occur right inside your COMROT. You may need to rename the enkf folder (enkf.gdas.$PDY -> enkfgdas.$PDY).
 
-Due to a recent change in the dycore, you may also need an additional offline step to fix the checksum of the NetCDF files for warm start. See the [fix netcdf checksum section above](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions/_edit#fix-netcdf-checksum).
+Due to a recent change in the dycore, you may also need an additional offline step to fix the checksum of the NetCDF files for warm start. See the [fix netcdf checksum section above](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#fix-netcdf-checksum).
 
 ### GFSv16 (March 2021) Pre-Implementation Parallel HPSS Locations
 
