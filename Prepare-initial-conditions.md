@@ -182,9 +182,9 @@ drwxr-xr-x    2 nwprod    prod           11776 Apr 19 23:44 20210420
 
 The warm starts and other output from production are at C768 deterministic and C384 EnKF. The warm start files must be converted to your desired resolution(s) using chgres_cube if you wish to run a different resolution. If you are running a C768/C384 experiment you can use them as is.
 
-### Fix NetCDF checksum
+### Fix NetCDF checksum issue
 
-Due to a recent change in the dycore, you may also need an additional offline step to fix the checksum of the NetCDF files for warm start:
+Due to a recent change in UFS, the setting to bypass the data verification no longer works, so you may also need an additional offline step to delete the checksum of the NetCDF files for warm start:
 ```
 # On RDHPCS
 module load nco/4.9.3
