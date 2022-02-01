@@ -200,7 +200,7 @@ module load nco/4.7.9
 
 # On all
 cd $COMROT
-for f in $(find ./ -name *tile*.nc) $(find ./ -name *fv_srf_wnd.res.tile*.nc); do echo $f; ncatted -a checksum,,d,, $f; done
+for f in $(find ./ -name *tile*.nc); do echo $f; ncatted -a checksum,,d,, $f; done
 ```
 
 #### What files should you pull for starting a new experiment with warm starts from production?
