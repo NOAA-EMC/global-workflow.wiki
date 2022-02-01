@@ -41,7 +41,7 @@ Other authoritative repository branches may also be protected at the request of 
 
 The following steps should be followed in order to make changes to the develop branch of global-workflow. Communication with the code managers throughout the process is encouraged.
 
-1. Issue - Open issue to document changes. Reference this issue in commits to your branches (e.g. git commit -m "Issue #23 - blah changes for what-not code") [Click here to open a new global-workflow issue.](https://github.com/NOAA-EMC/global-workflow/issues/new)
+1. Issue - Open issue to document changes. Reference this issue in commits to your branches (e.g. git commit -m "Issue #23 - blah changes for what-not code") [Click here to open a new global-workflow issue.](https://github.com/NOAA-EMC/global-workflow/issues/new/choose)
 2. GitFlow - Follow [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) procedures for development (branch names, forking vs branching, etc.). [Read more here about GitFlow at EMC.](https://docs.google.com/document/d/1H5McooP-ZmDIOhcy4zJwdFVk3DyjbJt_Nyqj4QGBRBU/edit?usp=sharing)
 3. To fork or not to fork? - If not working within authoritative repository create a fork of the authoritative repository. [Read more here about forking in GitHub.](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
 4. Branch - Create branch in either authoritative repository or fork of authoritative repository. See the "Where to do development?" section for how to determine where. Follow Gitflow conventions when creating branch.
