@@ -11,8 +11,8 @@ Sections:
 ## Code managers
 
 * Kate Friedman - @KateFriedman-NOAA / kate.friedman@noaa.gov
-* Dan Iredell - @DanIredell-NOAA / dan.iredell@noaa.gov
 * Walter Kolczynski - @WalterKolczynski-NOAA / walter.kolczynski@noaa.gov
+* Dan Iredell - @DanIredell-NOAA / dan.iredell@noaa.gov
 
 ## Where to do development?
 
