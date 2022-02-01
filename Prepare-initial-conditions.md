@@ -199,8 +199,8 @@ module load intel/19.1.3.304
 module load nco/4.7.9
 
 # On all
-ncatted -a checksum,,d,, ${RESTARTinp}/${PDY}.${cyc}0000.fv_core.res.tile1.nc ./fv_core.res.tile1.nc
-ncatted -a checksum,,d,, ${RESTARTinp}/${PDY}.${cyc}0000.fv_tracer.res.tile1.nc ./fv_tracer.res.tile1.nc
+cd $COMROT
+for f in $(find ./ -name *tile*.nc) $(find ./ -name *fv_srf_wnd.res.tile*.nc); do echo $f; ncatted -a checksum,,d,, $f; done
 ```
 
 #### What files should you pull for starting a new experiment with warm starts from production?
