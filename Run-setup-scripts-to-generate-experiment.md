@@ -1,4 +1,4 @@
-To run the setup scripts, you need to make sure to have a copy of python3 with numpy available. The easiest way to guarantee this is to load python from the [official hpc-stack installation](https://github.com/NOAA-EMC/hpc-stack/wiki/Official-Installations) for the machine you are on:
+To run the setup scripts, you need to make sure to have a copy of `python3` with `numpy` available. The easiest way to guarantee this is to load python from the [official hpc-stack installation](https://github.com/NOAA-EMC/hpc-stack/wiki/Official-Installations) for the machine you are on:
 
 Hera:
 ```
@@ -36,7 +36,7 @@ module load rocoto/1.3.0rc2
 ## Free-forecast experiment
 
 Scripts that will be used:
-* ush/rocoto/setup_expt_fcstonly.py
+* ush/rocoto/setup_expt.py
 * ush/rocoto/setup_workflow_fcstonly.py
 
 ### 1) Run experiment generator script (creates EXPDIR and COMROT)
@@ -45,10 +45,11 @@ Scripts that will be used:
 
 ```
 cd ush/rocoto
-./setup_expt_fcstonly.py --app $APP --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --res $RES --gfs_cyc $GFS_CYC --comrot $COMROT --expdir $EXPDIR
+./setup_expt.py forecast-only --app $APP --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --res $RES --gfs_cyc $GFS_CYC --comrot $COMROT --expdir $EXPDIR
 ```
 
 ...where:
+* `forecast-only` is the first positional argument that instructs the setup script to produce an experiment directory for forecast only experiments.
 * $APP is the target application, one of:
   * ATM: atmosphere-only [default]
   * ATMW: atm-wave
@@ -68,13 +69,13 @@ Examples:
 Atm-only
 ```
 cd ush/rocoto
-./setup_expt_fcstonly.py --pslot test --configdir /home/Joe.Schmo/git/global-workflow/parm/config --idate 2020010100 --edate 2020010118 --res 384 --gfs_cyc 4 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir
+./setup_expt.py forecast-only --pslot test --configdir /home/Joe.Schmo/git/global-workflow/parm/config --idate 2020010100 --edate 2020010118 --res 384 --gfs_cyc 4 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir
 ```
 
 Coupled
 ```
 cd ush/rocoto
-./setup_expt_fcstonly.py --app S2SW --pslot coupled_test --configdir ../../parm/config --idate 2013040100 --edate 2013040100 --res 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir 
+./setup_expt.py forecast-only --app S2SW --pslot coupled_test --configdir ../../parm/config --idate 2013040100 --edate 2013040100 --res 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir 
 ```
 
 ### 2) Set user and experiment settings
@@ -126,7 +127,7 @@ Scripts that will be used:
 
 ```
 cd ush/rocoto
-./setup_expt.py --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --comrot $COMROT --expdir $EXPDIR [ --icsdir $ICSDIR --resdet $RESDET --resens $RESENS --nens $NENS --gfs_cyc $GFS_CYC ]
+./setup_expt.py cycled --pslot $PSLOT --configdir $CONFIGDIR --idate $IDATE --edate $EDATE --comrot $COMROT --expdir $EXPDIR [ --icsdir $ICSDIR --resdet $RESDET --resens $RESENS --nens $NENS --gfs_cyc $GFS_CYC ]
 ```
 (Coupling cycled not yet supported)
 
@@ -134,10 +135,11 @@ Example:
 
 ```
 cd ush/rocoto
-./setup_expt.py --pslot test --configdir /home/Joe.Schmo/git/global-workflow/parm/config --idate 2020010100 --edate 2020010118 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --resdet 384 --resens 192 --nens 80 --gfs_cyc 4
+./setup_expt.py cycled --pslot test --configdir /home/Joe.Schmo/git/global-workflow/parm/config --idate 2020010100 --edate 2020010118 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --resdet 384 --resens 192 --nens 80 --gfs_cyc 4
 ```
 
 ...where:
+* `cycled` is the first positional argument that instructs the setup script to produce an experiment directory for cycled experiments.
 * $PSLOT is the name of your experiment
 * $CONFIGDIR is the path to the /config folder under the copy of the system you're using (i.e. $PATH_TO_CLONE/parm/config/)
 * $IDATE is the initial start date of your run (first cycle CDATE, YYYYMMDDCC)
@@ -153,7 +155,7 @@ cd ush/rocoto
 Example setup_expt.py on WCOSS_C:
 
 ```
-SURGE-slogin1 > ./setup_expt.py --pslot fv3demo --configdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/git/global-workflow/parm/config --idate 2017073118 --edate 2017080106 --comrot /gpfs/hps2/ptmp/Joe.Schmo --expdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/para_gfs
+SURGE-slogin1 > ./setup_expt.py cycled --pslot fv3demo --configdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/git/global-workflow/parm/config --idate 2017073118 --edate 2017080106 --comrot /gpfs/hps2/ptmp/Joe.Schmo --expdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/para_gfs
 
 SDATE = 2017-07-31 18:00:00
 EDATE = 2017-08-01 06:00:00
@@ -170,7 +172,7 @@ The message about the config.base.default is telling you that you are free to de
 What happens if I run setup_expt.py again for an experiment that already exists:
 
 ```
-SURGE-slogin1 > ./setup_expt.py --pslot fv3demo --configdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/git/global-workflow/parm/config --idate 2017073118 
+SURGE-slogin1 > ./setup_expt.py forecast-only --pslot fv3demo --configdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/git/global-workflow/parm/config --idate 2017073118 
 --edate 2017080106 --comrot /gpfs/hps2/ptmp/Joe.Schmo --expdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/para_gfs
 
 COMROT already exists in /gpfs/hps2/ptmp/Joe.Schmo/fv3demo
