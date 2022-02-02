@@ -69,13 +69,13 @@ Examples:
 Atm-only
 ```
 cd ush/rocoto
-./setup_expt.py forecast-only --pslot test --configdir /home/Joe.Schmo/git/global-workflow/parm/config --idate 2020010100 --edate 2020010118 --res 384 --gfs_cyc 4 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir
+./setup_expt.py forecast-only --pslot test --idate 2020010100 --edate 2020010118 --res 384 --gfs_cyc 4 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir 
 ```
 
 Coupled
 ```
 cd ush/rocoto
-./setup_expt.py forecast-only --app S2SW --pslot coupled_test --configdir ../../parm/config --idate 2013040100 --edate 2013040100 --res 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir 
+./setup_expt.py forecast-only --app S2SW --pslot coupled_test --idate 2013040100 --edate 2013040100 --res 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --icsdir /some_large_disk_area/Joe.Schmo/icsdir
 ```
 
 ### 2) Set user and experiment settings
@@ -144,7 +144,7 @@ cd ush/rocoto
 * $CONFIGDIR is the path to the /config folder under the copy of the system you're using (i.e. $PATH_TO_CLONE/parm/config/)
 * $IDATE is the initial start date of your run (first cycle CDATE, YYYYMMDDCC)
 * $EDATE is the ending date of your run (YYYYMMDDCC) and is the last cycle that will complete
-* $ICSDIR is the path to the ICs for your run if generated separately. 
+* $ICSDIR is the path to the ICs for your run if generated separately.
 * $COMROT is the path to your experiment output directory. Do not use noscrub space on Cray for COMROT, use ptmp. _DO NOT include PSLOT folder at end of path, it’ll be built for you._
 * $EXPDIR is the path to your experiment directory where your configs will be placed and where you will find your workflow monitoring files (i.e. rocoto database and xml file). DO NOT include PSLOT folder at end of path, it will be built for you.
 * $RESDET is the FV3 resolution of the deterministic forecast (i.e. ‘--resdet 768’, optional, default is C384)
@@ -155,7 +155,7 @@ cd ush/rocoto
 Example setup_expt.py on WCOSS_C:
 
 ```
-SURGE-slogin1 > ./setup_expt.py cycled --pslot fv3demo --configdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/git/global-workflow/parm/config --idate 2017073118 --edate 2017080106 --comrot /gpfs/hps2/ptmp/Joe.Schmo --expdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/para_gfs
+SURGE-slogin1 > ./setup_expt.py cycled --pslot fv3demo --idate 2017073118 --edate 2017080106 --comrot /gpfs/hps2/ptmp/Joe.Schmo --expdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/para_gfs
 
 SDATE = 2017-07-31 18:00:00
 EDATE = 2017-08-01 06:00:00
@@ -172,7 +172,7 @@ The message about the config.base.default is telling you that you are free to de
 What happens if I run setup_expt.py again for an experiment that already exists:
 
 ```
-SURGE-slogin1 > ./setup_expt.py forecast-only --pslot fv3demo --configdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/git/global-workflow/parm/config --idate 2017073118 
+SURGE-slogin1 > ./setup_expt.py forecast-only --pslot fv3demo --idate 2017073118 
 --edate 2017080106 --comrot /gpfs/hps2/ptmp/Joe.Schmo --expdir /gpfs/hps3/emc/global/noscrub/Joe.Schmo/para_gfs
 
 COMROT already exists in /gpfs/hps2/ptmp/Joe.Schmo/fv3demo
