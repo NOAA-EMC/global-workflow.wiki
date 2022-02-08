@@ -13,6 +13,10 @@ WCOSS-Dell:
 ```
 module load python/3.6.3
 ```
+WCOSS2:
+```
+module load python/3.8.6
+```
 
 If running with Rocoto make sure to have a Rocoto module loaded before running setup scripts:
 
