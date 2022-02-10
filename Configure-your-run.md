@@ -21,3 +21,4 @@ The global-workflow configs contain default settings that match operations. User
 | DO_VRFY | Run vrfy job | NO | YES | Whether to include vrfy job (GSI monitoring, tracker, VSDB, fit2obs) |
 | DO_METP | Run METplus jobs | YES | YES | One cycle spinup |
 | DO_VSDB | Run VSDB package | YES | NO | Retiring in GFSv17+ |
+| LOCALARCH | Archive to a local directory | NO | Possibly | Instead of archiving data to HPSS, archive to a local directory, specified by ATARDIR. If LOCALARCH=YES, then HPSSARCH must =NO. Changing HPSSARCH from YES to NO will adjust the XML. |
