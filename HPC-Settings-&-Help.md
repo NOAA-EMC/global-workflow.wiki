@@ -57,9 +57,7 @@ For the manage_externals utility functioning:
 
 ## Stacksize on Hera & Orion
 
-Stacksize to avoid UPP hang
-
-The UPP on Hera/Orion needs an unlimited stacksize. If your post jobs hang check the following setting is in your appropriate .*rc file:
+Some GFS components, like the UPP, need an unlimited stacksize. Add the following setting into your appropriate .*rc file to support these components:
 
 csh:
 
