@@ -55,11 +55,11 @@ For the manage_externals utility functioning:
 * Error: `fatal: ssh variant 'simple' does not support setting port`
 * Fix: `$ git config --global ssh.variant ssh`
 
-## Stacksize on Hera
+## Stacksize on Hera & Orion
 
-Stacksize to avoid UPP/EMC_post hang
+Stacksize to avoid UPP hang
 
-The UPP on Hera needs an unlimited stacksize. If your post jobs hang check the following setting is in your appropriate .*rc file:
+The UPP on Hera/Orion needs an unlimited stacksize. If your post jobs hang check the following setting is in your appropriate .*rc file:
 
 csh:
 
@@ -67,7 +67,7 @@ csh:
 
 sh/bash/ksh:
 
-`ulimit -S -s unlimited`
+`ulimit -s unlimited`
 
 ## Forecast hangs due to issue with ssh-keys
 
