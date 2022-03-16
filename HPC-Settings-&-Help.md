@@ -40,17 +40,18 @@ Use the --no-ff option to make sure there is always a merge commit when a fast-f
 
 For any merge with multiple commits, a short synopsis of the merge should appear between the title and the list of commit titles added by merge.log.
 
-### Version on WCOSS HPCs
+### Version
 
-#### WCOSS-Dell
+It is advised to use Git v2+ when available:
 
-It is advised to use Git v2.14.3 or newer: `module load git/2.14.3`
+| Machine | Default | Recommended |
+|---------|---------|-------------|
+| Hera    | v2.18.0 | default |
+| Orion   | v1.8.3.1 | `module load git/2.28.0` |
+| WCOSS-Dell | v1.8.3.1 | `module load git/2.14.3` |
+| WCOSS2  | v2.26.2 | default or `module load git/2.29.0` |
 
-#### WCOSS-Cray
-
-It is advised to use Git v2.18.0 or newer: `module load git/2.18.0`
-
-### Output format on WCOSS-Cray
+### Output format
 
 For proper display of Git command output (e.g. git branch and git diff) type the following once on both machines:
 
