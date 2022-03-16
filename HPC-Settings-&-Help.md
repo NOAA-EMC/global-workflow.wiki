@@ -40,20 +40,26 @@ Use the --no-ff option to make sure there is always a merge commit when a fast-f
 
 For any merge with multiple commits, a short synopsis of the merge should appear between the title and the list of commit titles added by merge.log.
 
-### WCOSS-Cray
+### Version on WCOSS HPCs
 
-Git version: make sure to use Git v2.18.0:
+#### WCOSS-Dell
 
-`$ module load git/2.18.0`
+It is advised to use Git v2.14.3 or newer: `module load git/2.14.3`
+
+#### WCOSS-Cray
+
+It is advised to use Git v2.18.0 or newer: `module load git/2.18.0`
+
+### Output format on WCOSS-Cray
 
 For proper display of Git command output (e.g. git branch and git diff) type the following once on both machines:
 
-`$ git config --global core.pager 'less -FRX'`
+`git config --global core.pager 'less -FRX'`
 
 For the manage_externals utility functioning:
 
 * Error: `fatal: ssh variant 'simple' does not support setting port`
-* Fix: `$ git config --global ssh.variant ssh`
+* Fix: `git config --global ssh.variant ssh`
 
 ## Stacksize on Hera & Orion
 
