@@ -20,6 +20,47 @@ For coupled (prototype 7.2 equivalent without aerosols):
 > sh link_workflow.sh emc [dell][hera][orion] coupled
 ```
 
+## Component access
+
+Most components cloned via the checkout process are publicly available on GitHub and do not require special access. There is one exception however: the GSI component submodules still reside on NOAA VLab and require access permissions to clone, even though the main GSI repository is available publicly on GitHub. Users cloning global-workflow will need access to the GSI submodules so the GSI checkout occurs fully/properly.
+
+### Question: What happens if I don't have access to the GSI submodule repositories?
+Answer: Your sorc/gsi.fd/fix and sorc/gsi.fd/libsrc folders will be empty and your GSI build (via build_all.sh or build_gsi.sh) will fail.
+
+### Gain access to the GSI submodule repositories on VLab
+
+1. Ensure you have access to VLab Gerrit: log into VLab (https://vlab.noaa.gov/) with your noaa.gov email or request an outside collaborator account (discuss with your supervisor)
+2. Send an access request to the GSI code manager Mike Lueken (michael.lueken@noaa.gov).
+
+### Set up Gerrit access on HPCs to properly clone the GSI submodules from VLab Gerrit (repeat for each HPC)
+
+1. Add your ssh keys from the specific HPC into your VLab Gerrit account settings
+
+* Log into https://vlab.noaa.gov/code-review
+* Navigate to your Gerrit Settings - SSH Keys page: https://vlab.noaa.gov/code-review/settings/#SSHKeys
+* Drop your ssh keys into the "New SSH key" box and click the "ADD NEW SSH KEY" button
+* You should receive an email from VLab confirming the ssh key was added.
+
+2. Create a config file in your .ssh folder on the specific HPC and add the following into it:
+
+```
+Host gerrit
+HostName vlab.noaa.gov
+        User First.Last
+        Port 29418
+```
+
+...where "First.Last" is your VLab username (don't include the @noaa.gov part).
+
+Users on WCOSS2 need to do the config file setup differently:
+
+1. Create a new `.ssh-mine` folder and put the config file within
+2. In your .bashrc add the following:
+
+```
+export GIT_SSH_COMMAND="ssh -F $HOME/.ssh-mine/config -i /u/sshKeys/$USER/id_rsa"
+```
+
 ## 1) Clone workflow and component repositories
 
 ### Workflow:
