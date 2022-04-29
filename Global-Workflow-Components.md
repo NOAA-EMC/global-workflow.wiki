@@ -25,7 +25,7 @@ Components checked out via sorc/checkout.sh:
 * GSI: https://github.com/NOAA-EMC/GSI
 * GLDAS: https://github.com/NOAA-EMC/GLDAS
 * UPP: https://github.com/NOAA-EMC/EMC_post
-* UFS_UTILS: https://github.com/NOAA-EMC/UFS_UTILS
+* UFS_UTILS: https://github.com/ufs-community/UFS_UTILS
 * Verif-global: https://github.com/NOAA-EMC/EMC_verif-global
 * GFS WAFS: https://github.com/NOAA-EMC/EMC_gfs_wafs
 
