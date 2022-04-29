@@ -33,12 +33,9 @@ Components checked out via sorc/checkout.sh:
 
 ## Libraries
 
-All NCEP codes are built using NCEP libraries known as "NCEPLIBS". These libraries are available on supported platforms in the following locations:
+All NCEP codes are built using NCEP libraries known as "NCEPLIBS", which are available via HPC-STACK on supported NOAA HPC platforms. Find information on official installations of HPC-STACK here:
 
-* Tide/Gyre: /nceplibs/NCEPLIBS/modulefiles
-* Luna/Surge: /gpfs/hps/usrx/local/nceplibs/NCEPLIBS/modulefiles
-* Mars/Venus: /usrx/local/nceplibs/dev/NCEPLIBS/modulefiles
-* Hera: /scratch2/NCEPDEV/nwprod/NCEPLIBS/modulefiles
+https://github.com/NOAA-EMC/hpc-stack/wiki/Official-Installations
 
 ## Observation data (OBSPROC/prep)
 
