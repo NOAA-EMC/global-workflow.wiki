@@ -48,12 +48,14 @@ Observation data, also known as dump data, is prepared in production and then ar
 
 * WCOSS (all partitions): /gpfs/dell3/emc/global/dump
 * Hera: /scratch1/NCEPDEV/global/glopara/dump
+* Orion: /work/noaa/rstprod/dump
+* WCOSS2: TBD
 
 ### Data processing
 
-Upstream of the global-workflow is the collection, quality control, and packaging of observed weather. The handling of that data is done by the OBSPROC group codes and scripts. The global-workflow uses two code/script packages from OBSPROC to run it's prep step to prepare observation data for use by the analysis system:
+Upstream of the global-workflow is the collection, quality control, and packaging of observed weather. The handling of that data is done by the OBSPROC group codes and scripts. The global-workflow uses two packages from OBSPROC to run its prep step to prepare observation data for use by the analysis system:
 
-1) obsproc_prep
-2) obsproc_global
+1. https://github.com/NOAA-EMC/obsproc
+2. https://github.com/NOAA-EMC/prepobs
 
 Both package versions and locations on support platforms are set in the global-workflow system configs.
