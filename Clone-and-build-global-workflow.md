@@ -120,13 +120,20 @@ Each component cloned via checkout.sh will have a log (checkout-COMPONENT.log). 
 Under the /sorc folder is a script to build all components called build_all.sh. After running checkout.sh run this script to build all components codes:
 
 ```
-> sh build_all.sh [-c]
+> ./build_all.sh [-a UFS_app][-c build_config][-h][-v]
+  -a UFS_app:
+    Build a specific UFS app instead of the default
+  -c build_config:
+    Selectively build based on the provided config instead of the default config
+  -h:
+    Print usage message and exit
+  -v:
+    Run all scripts in verbose mode
 ```
-(Use the -c option to compile for coupled UFS)
 
 A partial build option is also available via two methods:
 
-a) modify fv3gfs_build.cfg config file to disable/enable particular builds and then rerun build_all.sh (use cpl_build.cfg if using -c)
+a) modify gfs_build.cfg config file to disable/enable particular builds and then rerun build_all.sh
 
 b) run individual build scripts also available in /sorc folder for each component or group of codes
 
