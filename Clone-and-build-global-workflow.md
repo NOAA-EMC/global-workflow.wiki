@@ -6,18 +6,18 @@ Quick clone/build/link instructions (more detailed instructions below):
 ```
 > git clone https://github.com/NOAA-EMC/global-workflow.git
 > cd global-workflow/sorc
-> sh checkout.sh
-> sh build_all.sh
-> sh link_workflow.sh emc [dell][cray][hera][jet][orion]
+> ./checkout.sh
+> ./build_all.sh
+> ./link_workflow.sh emc [dell][cray][hera][jet][orion]
 ```
 
-For coupled (prototype 7.2 equivalent without aerosols):
+For coupled (prototype 8b equivalent):
 ```
 > git clone https://github.com/NOAA-EMC/global-workflow.git
 > cd global-workflow/sorc
-> sh checkout.sh
-> sh build_all.sh -c
-> sh link_workflow.sh emc [dell][hera][orion] coupled
+> ./checkout.sh
+> ./build_all.sh
+> ./link_workflow.sh emc [dell][hera][orion] coupled
 ```
 
 ## Component access
@@ -104,13 +104,13 @@ Once you have cloned the workflow repository it's time to checkout/clone its com
 
 ```
 > cd sorc
-> sh checkout.sh
+> ./checkout.sh
 ```
 
 If wishing to run with the operational GTG UPP and WAFS (only for select users) provide the -o flag with checkout.sh:
 
 ```
-> sh checkout.sh -o
+> ./checkout.sh -o
 ```
 
 Each component cloned via checkout.sh will have a log (checkout-COMPONENT.log). Check the screen output and logs for clone errors.
@@ -143,7 +143,7 @@ At runtime the global-workflow needs all pieces in place within the main superst
 
 After running the checkout and build scripts run the link script:
 
-`sh link_workflow.sh $RUN_ENVIR $MACHINE [coupled]`
+`./link_workflow.sh $RUN_ENVIR $MACHINE [coupled]`
 
 ...where:
 
@@ -153,6 +153,6 @@ After running the checkout and build scripts run the link script:
 
 Examples:
 
-`> sh link_workflow.sh emc hera`
+`> ./link_workflow.sh emc hera`
 
-`> sh link_workflow.sh emc orion coupled`
+`> ./link_workflow.sh emc orion coupled`
