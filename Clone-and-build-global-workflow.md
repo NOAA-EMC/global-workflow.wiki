@@ -143,16 +143,15 @@ At runtime the global-workflow needs all pieces in place within the main superst
 
 After running the checkout and build scripts run the link script:
 
-`./link_workflow.sh $RUN_ENVIR $MACHINE [coupled]`
+`./link_workflow.sh $RUN_ENVIR $MACHINE`
 
 ...where:
 
 * RUN_ENVIR is either "emc" or "nco". The "nco" option is only used by NCO during installation into production. Users should use the "emc" option otherwise.
 * MACHINE is the HPC/platform/machine you're on. Options are: dell, cray, hera, orion
-* Include `coupled` if linking for the coupled system
 
 Examples:
 
 `> ./link_workflow.sh emc hera`
 
-`> ./link_workflow.sh emc orion coupled`
+`> ./link_workflow.sh emc orion`
