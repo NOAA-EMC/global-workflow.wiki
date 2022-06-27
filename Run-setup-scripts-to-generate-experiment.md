@@ -49,7 +49,7 @@ Scripts that will be used:
 
 ```
 cd ush/rocoto
-./setup_expt.py forecast-only --idate $IDATE --edate $EDATE [--app $APP] [--aerosols] [--start $START] [--gfs_cyc $GFS_CYC] [--resdet $RESDET]
+./setup_expt.py forecast-only --idate $IDATE --edate $EDATE [--app $APP] [--start $START] [--gfs_cyc $GFS_CYC] [--resdet $RESDET]
   [--pslot $PSLOT] [--configdir $CONFIGDIR] [--comrot $COMROT] [--expdir $EXPDIR] [--icsdir $ICSDIR]
 ```
 
@@ -58,9 +58,10 @@ cd ush/rocoto
 * $APP is the target application, one of:
   * ATM: atmosphere-only [default]
   * ATMW: atm-wave
+  * ATMA: atm-aerosols
   * S2S: atm-ocean-ice
   * S2SW: atm-ocean-ice-wave
-* --aerosols, if set, will turn on the aerosol model (GOCART)
+  * S2SWA: atm-ocean-ice-wave-aerosols
 * $START is the start type (warm or cold [default])
 * $IDATE is the initial start date of your run (first cycle CDATE, YYYYMMDDCC)
 * $EDATE is the ending date of your run (YYYYMMDDCC) and is the last cycle that will complete
@@ -91,7 +92,7 @@ cd ush/rocoto
 Coupled with aerosols
 ```
 cd ush/rocoto
-./setup_expt.py forecast-only --app S2SW --aerosols --pslot coupled_test --idate 2013040100 --edate 2013040100 --resdet 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --icsdir /some_large_disk_area/Joe.Schmo/icsdir
+./setup_expt.py forecast-only --app S2SWA --pslot coupled_test --idate 2013040100 --edate 2013040100 --resdet 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --icsdir /some_large_disk_area/Joe.Schmo/icsdir
 ```
 
 ### 2) Set user and experiment settings
