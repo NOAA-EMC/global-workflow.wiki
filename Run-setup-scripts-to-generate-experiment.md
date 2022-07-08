@@ -108,6 +108,11 @@ Go to your EXPDIR and check/change the following variables within your config.ba
 * HPSS_PROJECT (project on HPSS if archiving)
 * ATARDIR (location on HPSS if archiving)
 
+If you are using cycling, also change these:
+* imp_physics from 8 (Thompson) to 11 (GFDL)
+* CCPP_SUITE to FV3_GFS_v16 (or another suite that uses GFDL)
+(This is a temporary measure until cycling mode works with Thompson.)
+
 Some of those variables will be found within a machine-specific if-block so make sure to change the correct ones for the machine you'll be running on.
 
 Now is also the time to change any other variables/settings you wish to change in config.base or other configs. _Do that now._ Once done making changes to the configs in your EXPDIR go back to your clone to run the second setup script.
