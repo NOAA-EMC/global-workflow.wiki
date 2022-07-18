@@ -9,10 +9,6 @@ Orion:
 ```
 module load python/3.7.5
 ```
-WCOSS-Dell:
-```
-module load python/3.6.3
-```
 WCOSS2:
 ```
 module load python/3.8.6
@@ -31,17 +27,11 @@ module load contrib
 module load rocoto/1.3.3
 ```
 
-WCOSS-Dell: 
-```
-module use /usrx/local/dev/emc_rocoto/modulefiles
-module load rocoto/1.3.0rc2
-```
-
 ## Free-forecast experiment
 
 Scripts that will be used:
 * ush/rocoto/setup_expt.py
-* ush/rocoto/setup_workflow_fcstonly.py
+* ush/rocoto/setup_xml.py
 
 ### 1) Run experiment generator script (creates EXPDIR and COMROT)
 
@@ -124,24 +114,24 @@ https://github.com/NOAA-EMC/global-workflow/wiki/Configure-your-run
 ### 3) Run workflow generator script (creates ROCOTO xml in EXPDIR)
 
 ```
-./setup_workflow_fcstonly.py --expdir $EXPDIR/$PSLOT
+./setup_xml.py $EXPDIR/$PSLOT
 ```
 
 Example:
 
 ```
-./setup_workflow_fcstonly.py --expdir /some_safe_disk_area/Joe.Schmo/expdir/test
+./setup_xml.py /some_safe_disk_area/Joe.Schmo/expdir/test
 ```
 
 ### 4) Resulting files from setup scripts
 
-You will now have a rocoto xml file in your EXPDIR ($PSLOT.xml) and a crontab file generated for your use. If you do not have a crontab file you may not have had the rocoto module loaded. To fix this: load a rocoto module and then rerun setup_workflow*.py script again. Cron is handled differently on WCOSS-Dell so follow different instructions for setting up your rocoto cron on Mars/Venus.
+You will now have a rocoto xml file in your EXPDIR ($PSLOT.xml) and a crontab file generated for your use. If you do not have a crontab file you may not have had the rocoto module loaded. To fix this: load a rocoto module and then rerun setup_xml.py script again. Cron is handled differently on WCOSS-Dell so follow different instructions for setting up your rocoto cron on Mars/Venus.
 
 ## Cycled experiment
 
 Scripts that will be used: 
 * ush/rocoto/setup_expt.py
-* ush/rocoto/setup_workflow.py
+* ush/rocoto/setup_xml.py
 
 ### 1) Run experiment generator script (creates EXPDIR and COMROT)
 
@@ -248,15 +238,15 @@ https://github.com/NOAA-EMC/global-workflow/wiki/Configure-your-run
 ### 3) Run workflow generator script (creates ROCOTO xml in EXPDIR)
 
 ```
-./setup_workflow.py --expdir $EXPDIR/$PSLOT
+./setup_xml.py $EXPDIR/$PSLOT
 ```
 
 Example:
 
 ```
-./setup_workflow.py --expdir /some_safe_disk_area/Joe.Schmo/expdir/test
+./setup_xml.py /some_safe_disk_area/Joe.Schmo/expdir/test
 ```
 
 ### 4) Resulting files from setup scripts
 
-You will now have a rocoto xml file in your EXPDIR ($PSLOT.xml) and a crontab file generated for your use. If you do not have a crontab file you may not have had the rocoto module loaded. To fix this: load a rocoto module and then rerun setup_workflow*.py script again. Cron is handled differently on WCOSS-Dell so follow different instructions for setting up your rocoto cron on Mars/Venus.
+You will now have a rocoto xml file in your EXPDIR ($PSLOT.xml) and a crontab file generated for your use. If you do not have a crontab file you may not have had the rocoto module loaded. To fix this: load a rocoto module and then rerun setup_xml.py script again. Cron is handled differently on WCOSS-Dell so follow different instructions for setting up your rocoto cron on Mars/Venus.
