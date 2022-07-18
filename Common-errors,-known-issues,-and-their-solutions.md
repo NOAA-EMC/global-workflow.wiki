@@ -7,14 +7,14 @@
 
 Example of error:
 ```
-$ ./setup_workflow.py --expdir /path/to/your/experiment/directory
+$ ./setup_xml.py /path/to/your/experiment/directory
 Traceback (most recent call last):
   File "./setup_workflow.py", line 32, in <module>
 	from collections import OrderedDict
 ImportError: cannot import name OrderedDict
 ```
 
-**Cause:** Missing python in your environment
+**Cause:** Missing python module in your environment
 
 **Solution:** Load a python module ("module load python") and retry setup script.
 
