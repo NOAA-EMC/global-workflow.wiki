@@ -30,15 +30,15 @@ module load rocoto/1.3.3
 ## Free-forecast experiment
 
 Scripts that will be used:
-* ush/rocoto/setup_expt.py
-* ush/rocoto/setup_xml.py
+* workflow/setup_expt.py
+* workflow/setup_xml.py
 
 ### 1) Run experiment generator script (creates EXPDIR and COMROT)
 
 **_NOTE: The following command examples include variables for reference but users should not use environmental variables to submit the commands. Exporting variables like EXPDIR to your environment causes an error when the python scripts run. Please explicitly include the argument inputs when running both setup scripts._**
 
 ```
-cd ush/rocoto
+cd workflow
 ./setup_expt.py forecast-only --idate $IDATE --edate $EDATE [--app $APP] [--start $START] [--gfs_cyc $GFS_CYC] [--resdet $RESDET]
   [--pslot $PSLOT] [--configdir $CONFIGDIR] [--comrot $COMROT] [--expdir $EXPDIR] [--icsdir $ICSDIR]
 ```
@@ -69,19 +69,19 @@ Examples:
 
 Atm-only
 ```
-cd ush/rocoto
+cd workflow
 ./setup_expt.py forecast-only --pslot test --idate 2020010100 --edate 2020010118 --resdet 384 --gfs_cyc 4 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir 
 ```
 
 Coupled
 ```
-cd ush/rocoto
+cd workflow
 ./setup_expt.py forecast-only --app S2SW --pslot coupled_test --idate 2013040100 --edate 2013040100 --resdet 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --icsdir /some_large_disk_area/Joe.Schmo/icsdir
 ```
 
 Coupled with aerosols
 ```
-cd ush/rocoto
+cd workflow
 ./setup_expt.py forecast-only --app S2SWA --pslot coupled_test --idate 2013040100 --edate 2013040100 --resdet 384 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --icsdir /some_large_disk_area/Joe.Schmo/icsdir
 ```
 
@@ -130,8 +130,8 @@ You will now have a rocoto xml file in your EXPDIR ($PSLOT.xml) and a crontab fi
 ## Cycled experiment
 
 Scripts that will be used: 
-* ush/rocoto/setup_expt.py
-* ush/rocoto/setup_xml.py
+* workflow/setup_expt.py
+* workflow/setup_xml.py
 
 ### 1) Run experiment generator script (creates EXPDIR and COMROT)
 
@@ -140,7 +140,7 @@ Scripts that will be used:
 ```
 
 
-cd ush/rocoto
+cd workflow
 ./setup_expt.py cycled --idate $IDATE --edate $EDATE [--app $APP] [--start $START] [--gfs_cyc $GFS_CYC]
   [--resdet $RESDET] [--resens $RESENS] [--nens $NENS] [--cdump $CDUMP]
   [--pslot $PSLOT] [--configdir $CONFIGDIR] [--comrot $COMROT] [--expdir $EXPDIR] [--icsdir $ICSDIR]
@@ -169,7 +169,7 @@ cd ush/rocoto
 Example:
 
 ```
-cd ush/rocoto
+cd workflow
 ./setup_expt.py cycled --pslot test --configdir /home/Joe.Schmo/git/global-workflow/parm/config --idate 2020010100 --edate 2020010118 --comrot /some_large_disk_area/Joe.Schmo/comrot --expdir /some_safe_disk_area/Joe.Schmo/expdir --resdet 384 --resens 192 --nens 80 --gfs_cyc 4
 ```
 
