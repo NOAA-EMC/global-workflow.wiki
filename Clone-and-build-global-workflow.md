@@ -2,22 +2,24 @@ This section will provide details on cloning and building the global-workflow on
 
 ## Quick instructions
 
-Quick clone/build/link instructions (more detailed instructions below):
+Quick clone/build/link instructions (more detailed instructions below)
+
+For forecast-only (coupled or uncoupled):
 ```
 > git clone https://github.com/NOAA-EMC/global-workflow.git
 > cd global-workflow/sorc
 > ./checkout.sh
 > ./build_all.sh
-> ./link_workflow.sh emc [dell][cray][hera][jet][orion]
+> ./link_workflow.sh emc [hera][jet][orion]
 ```
 
-For coupled (prototype 8b equivalent):
+For cycled (GSI):
 ```
 > git clone https://github.com/NOAA-EMC/global-workflow.git
 > cd global-workflow/sorc
-> ./checkout.sh
+> ./checkout.sh -g
 > ./build_all.sh
-> ./link_workflow.sh emc [dell][hera][orion] coupled
+> ./link_workflow.sh emc [hera][jet][orion]
 ```
 
 ## Component access
@@ -100,15 +102,20 @@ The “checkout” command will checkout BRANCH_NAME and switch your clone to th
 
 ### Components:
 
-Once you have cloned the workflow repository it's time to checkout/clone its components. The components will be checked out under the /sorc folder via a script called checkout.sh. Run the script with no arguments:
+Once you have cloned the workflow repository it's time to checkout/clone its components. The components will be checked out under the /sorc folder via a script called checkout.sh. Run the script with no arguments for forecast-only:
 
 ```
 > cd sorc
 > ./checkout.sh
 ```
 
-If wishing to run with the operational GTG UPP and WAFS (only for select users) provide the -o flag with checkout.sh:
+Or with the `-g` switch to include GSI for cycling:
+```
+> cd sorc
+> ./checkout.sh -g
+```
 
+If wishing to run with the operational GTG UPP and WAFS (only for select users) provide the -o flag with checkout.sh:
 ```
 > ./checkout.sh -o
 ```
