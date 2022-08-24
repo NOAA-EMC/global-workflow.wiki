@@ -197,6 +197,8 @@ module load NCO/4.7.0
 # On WCOSS2
 module load intel/19.1.3.304
 module load netcdf/4.7.4
+module load udunits/2.2.28
+module load gsl/2.7
 module load nco/4.7.9
 
 # On all
