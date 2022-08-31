@@ -49,6 +49,13 @@ The following steps should be followed in order to make changes to the develop b
 7. Complete - When review and testing is complete the code manager will complete the pull request and subsequent merge/commit.
 8. Cleanup - When complete the lead developer should delete the branch and close the issue. "Closing keywords" can be used in the PR to automatically close associated issues.
 
+## Code standards
+All scripts should be in either bash or python 3.
+
+We have adopted the [Google style guide](https://google.github.io/styleguide/shellguide.html) for shell scripts and [PEP-8](https://peps.python.org/pep-0008/) for python.
+
+All new code after 2022 Sep 1 will be required to meet these standards. We will slowly be updating existing scripts to comply with the standards. We are also in the process of adding GitHub actions to automatically lint code submitted for PRs.
+
 ## Commit message standards
 
 _**ALL**_ commits must follow best practices for commit messages: https://chris.beams.io/posts/git-commit/
