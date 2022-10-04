@@ -10,7 +10,7 @@ For forecast-only (coupled or uncoupled):
 > cd global-workflow/sorc
 > ./checkout.sh
 > ./build_all.sh
-> ./link_workflow.sh emc [hera][jet][orion]
+> ./link_workflow.sh
 ```
 
 For cycled (GSI):
@@ -19,7 +19,7 @@ For cycled (GSI):
 > cd global-workflow/sorc
 > ./checkout.sh -g
 > ./build_all.sh
-> ./link_workflow.sh emc [hera][jet][orion]
+> ./link_workflow.sh
 ```
 
 ## Component access
@@ -150,15 +150,10 @@ At runtime the global-workflow needs all pieces in place within the main superst
 
 After running the checkout and build scripts run the link script:
 
-`./link_workflow.sh $RUN_ENVIR $MACHINE`
+`./link_workflow.sh [-o]`
 
 ...where:
-
-* RUN_ENVIR is either "emc" or "nco". The "nco" option is only used by NCO during installation into production. Users should use the "emc" option otherwise.
-* MACHINE is the HPC/platform/machine you're on. Options are: dell, cray, hera, orion
+* -o: Run in operations (NCO) mode. This creates copies instead of using symlinks and is generally only used by NCO during installation into production.
 
 Examples:
-
-`> ./link_workflow.sh emc hera`
-
-`> ./link_workflow.sh emc orion`
+`> ./link_workflow.sh`
