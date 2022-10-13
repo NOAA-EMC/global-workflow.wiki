@@ -13,6 +13,10 @@ WCOSS2:
 ```
 module load python/3.8.6
 ```
+S4:
+```
+module load miniconda/3.8-s4
+```
 
 If running with Rocoto make sure to have a Rocoto module loaded before running setup scripts:
 
@@ -20,17 +24,19 @@ Hera:
 ```
 module load rocoto/1.3.3
 ```
-
 Orion: 
 ```
 module load contrib
 module load rocoto/1.3.3
 ```
-
 WCOSS2:
 ```
 module use /apps/ops/test/nco/modulefiles/
 module load core/rocoto/1.3.4
+```
+S4:
+```
+module load rocoto/1.3.4
 ```
 
 ## Free-forecast experiment
