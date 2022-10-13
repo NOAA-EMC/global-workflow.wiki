@@ -59,9 +59,11 @@ Operations/production output location on HPSS: /NCEPPROD/hpssprod/runhistory/rh`
 
 ## Free-forecast coupled
 
-Coupled initial conditions are currently only generated offline and copied prior to the forecast run. Prototype initial conditions will automatically be used when setting up an experiment as an S2SW app, there is no need to do anything additional. Copies of initial conditions from the prototype runs are currently maintained on Hera, Orion, and WCOSS-Dell. The locations used are determined by `parm/config/config.coupled_ic`. If you need prototype ICs on another machine, please contact Walter (Walter.Kolczynski@noaa.gov).
+Coupled initial conditions are currently only generated offline and copied prior to the forecast run. Prototype initial conditions will automatically be used when setting up an experiment as an S2SW app, there is no need to do anything additional. Copies of initial conditions from the prototype runs are currently maintained on Hera, Orion, and WCOSS2. The locations used are determined by `parm/config/config.coupled_ic`. If you need prototype ICs on another machine, please contact Walter (Walter.Kolczynski@noaa.gov).
 
 # Manual Generation
+
+NOTE: Initial conditions cannot be generated on S4. These must be generated on another supported platform then pushed to S4. If you do not have access to a supported system or need assistance, please contact David Huber ([david.huber@noaa.gov](mailto:david.huber@noaa.gov)).
 
 ## Cold starts
 
@@ -89,7 +91,7 @@ cd fix
 sh link_fixdirs.sh emc $MACHINE
 ```
 
-...where $MACHINE is "cray", "dell", "hera", "jet", or "orion".
+...where $MACHINE is "wcoss2", "hera", "jet", or "orion".
 
 #### Configure your conversion:
 
@@ -106,7 +108,7 @@ Read the doc block at the top of the config and adjust the variables to meet you
 ./driver.$MACHINE.sh
 ```
 
-...where $MACHINE is currently "dell" or "cray" or "hera" or "jet" or "orion". Additional options will be available as support for other machines expands.
+...where $MACHINE is currently "wcoss2" or "hera" or "jet" or "orion". Additional options will be available as support for other machines expands.
 
 3 small jobs will be submitted:
 - 1 jobs to pull inputs off HPSS
