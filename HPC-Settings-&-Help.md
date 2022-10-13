@@ -31,6 +31,10 @@ b) If you need restricted data access on RDHPCS systems: go to the AIM system, c
 
 https://aim.rdhpcs.noaa.gov/
 
+## Optimizing the global workflow on S4
+
+The S4 cluster is relatively small and so optimizations are recommended to improve cycled runtimes. Please contact David Huber ([david.huber@noaa.gov](mailto:david.huber@noaa.gov)) if you are planning on running a cycled experiment on this system to obtain optimized configuration files.
+
 ## Git settings
 
 ### Merges
@@ -53,6 +57,7 @@ It is advised to use Git v2+ when available:
 | Orion   | v1.8.3.1 | `module load git/2.28.0` |
 | WCOSS-Dell | v1.8.3.1 | `module load git/2.14.3` |
 | WCOSS2  | v2.26.2 | default or `module load git/2.29.0` |
+| S4      | v1.8.3.1 | `module load git/2.30.0` |
 
 ### Output format
 
