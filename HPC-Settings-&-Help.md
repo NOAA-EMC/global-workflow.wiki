@@ -19,6 +19,8 @@ Any issues related to HPC/machine problems, and which are unrelated to the workf
 
 The GFS system ingests dump data files that contain global observation data. A number of these dump files contain restricted data which means those files come with an extra level of permissions called restricted or ‘rstprod’. Users who wish to run cycled GFS experiments, which both utilizes restricted observation data and produces output containing restricted data, will need to gain rstprod group access.
 
+NOTE: Only non-restricted data is available on S4.
+
 To request rstprod access, do either a and/or b below:
 
 a) If you need restricted data access on WCOSS, fill out form here:
@@ -63,7 +65,7 @@ For the manage_externals utility functioning:
 * Error: `fatal: ssh variant 'simple' does not support setting port`
 * Fix: `git config --global ssh.variant ssh`
 
-## Stacksize on Hera & Orion
+## Stacksize on R&Ds (Hera, Orion, S4)
 
 Some GFS components, like the UPP, need an unlimited stacksize. Add the following setting into your appropriate .*rc file to support these components:
 
