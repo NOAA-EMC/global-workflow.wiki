@@ -8,11 +8,12 @@ Any issues related to HPC/machine problems, and which are unrelated to the workf
 
 ## HPC helpdesks
 
-* WCOSS: wcoss-helpdesk@noaa.gov   (cc: George.Liu if you need your account unlocked)
+* WCOSS2: hpc.wcoss2-help@noaa.gov
 * Hera: rdhpcs.hera.help@noaa.gov
 * Orion:  rdhpcs.orion.help@noaa.gov
 * HPSS: rdhpcs.hpss.help@noaa.gov
 * Gaea: oar.gfdl.help@noaa.gov
+* S4: david.huber@noaa.gov
 
 ## Restricted data access
 
