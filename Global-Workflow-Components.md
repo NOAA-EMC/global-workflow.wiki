@@ -46,7 +46,8 @@ Observation data, also known as dump data, is prepared in production and then ar
 * WCOSS (all partitions): /gpfs/dell3/emc/global/dump
 * Hera: /scratch1/NCEPDEV/global/glopara/dump
 * Orion: /work/noaa/rstprod/dump
-* WCOSS2: TBD
+* WCOSS2: /lfs/h2/emc/global/noscrub/emc.global/dump
+* S4: /data/prod/glopara/dump
 
 ### Data processing
 
