@@ -55,7 +55,6 @@ It is advised to use Git v2+ when available:
 |---------|---------|-------------|
 | Hera    | v2.18.0 | default |
 | Orion   | v1.8.3.1 | `module load git/2.28.0` |
-| WCOSS-Dell | v1.8.3.1 | `module load git/2.14.3` |
 | WCOSS2  | v2.26.2 | default or `module load git/2.29.0` |
 | S4      | v1.8.3.1 | `module load git/2.30.0` |
 
