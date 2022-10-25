@@ -32,7 +32,7 @@ module load rocoto/1.3.3
 WCOSS2:
 ```
 module use /apps/ops/test/nco/modulefiles/
-module load core/rocoto/1.3.4
+module load core/rocoto/1.3.5
 ```
 S4:
 ```
