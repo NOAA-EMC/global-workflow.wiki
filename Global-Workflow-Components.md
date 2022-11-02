@@ -56,6 +56,13 @@ The CDUMP is either gdas, gfs, or rtofs. All three contain production output for
 
 The GDA also contains special versions of some datasets and experimental data that is being evaluated ahead of implementation into production. The following subfolder suffixes exist:
 
+| Suffix | What |
+| ---------|-----|
+| nr | Non-restricted versions of restricted files in production. |
+| ur | Un-restricted versions of restricted files in production. Produced and archived on a 48hrs delay. |
+| x | Experimental global datasets being evaluated for production. Dates and types vary depending on upcoming global upgrades. |
+| y | Similar to "x" but only used when there is a duplicate experimental file that is in the x subfolder with the same name. These files will be different from both the production versions (if that exists already) and the x versions. This suffix is rarely used. |
+| p | Pre-production copy of full dump dataset, as produced by NCO during final 30-day parallel ahead of implementation. Not always archived. |
 
 ### Data processing
 
