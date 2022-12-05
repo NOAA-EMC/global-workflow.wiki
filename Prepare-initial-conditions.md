@@ -91,7 +91,7 @@ cd fix
 sh link_fixdirs.sh emc $MACHINE
 ```
 
-...where $MACHINE is "wcoss2", "hera", "jet", or "orion".
+...where $MACHINE is "wcoss2", "hera", "jet", or "orion". Note: UFS-UTILS builds on Orion but due to the lack of HPSS access on Orion the gdas_init utility is not supported there.
 
 #### Configure your conversion:
 
@@ -108,7 +108,7 @@ Read the doc block at the top of the config and adjust the variables to meet you
 ./driver.$MACHINE.sh
 ```
 
-...where $MACHINE is currently "wcoss2" or "hera" or "jet" or "orion". Additional options will be available as support for other machines expands.
+...where $MACHINE is currently "wcoss2" or "hera" or "jet". Additional options will be available as support for other machines expands. Note: UFS-UTILS builds on Orion but due to lack of HPSS access there is no gdas_init driver for Orion nor support to pull initial conditions from HPSS for the gdas_init utility.
 
 3 small jobs will be submitted:
 - 1 jobs to pull inputs off HPSS
@@ -190,11 +190,6 @@ Due to a recent change in UFS, the setting to bypass the data verification no lo
 ```
 # On RDHPCS
 module load nco/4.9.3
-
-# On WCOSS
-module load ips/18.0.1.16
-module use /gpfs/dell3/usrx/local/dev/modulefiles
-module load NCO/4.7.0
 
 # On WCOSS2
 module load intel/19.1.3.304
