@@ -12,11 +12,9 @@
 
 ## Announcements:
 
-NOAA employees and affiliates can join the glopara-announce listserv to get updates on the global-workflow:
+General updates: NOAA employees and affiliates can join the gfs-announce distribution list to get updates on the GFS and global-workflow. Contact Kate Friedman (kate.friedman@noaa.gov) and Walter Kolczynski (walter.kolczynski@noaa.gov) to get added to the list or removed from it.
 
-https://www.lstsrv.ncep.noaa.gov/mailman/listinfo/ncep.list.emc.glopara-announce
-
-Additionally, users should adjust their "Watch" settings for this repo so they receive notifications as they'd like to. Find the "Watch" or "Unwatch" button towards the top right of this page and click it to adjust how you watch this repo.
+GitHub updates: Users should adjust their "Watch" settings for this repo so they receive notifications as they'd like to. Find the "Watch" or "Unwatch" button towards the top right of this page and click it to adjust how you watch this repo.
 
 ## How to develop global-workflow:
 
