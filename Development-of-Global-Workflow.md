@@ -3,6 +3,7 @@ Sections:
 * [Where to do development?](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#where-to-do-development)
 * [Protected branches](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#protected-branches)
 * [How to get changes into develop (HEAD) branch](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#how-to-get-changes-into-develop-head-branch)
+* [Code Standards](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#code-standards)
 * [Commit message standards](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#commit-message-standards)
 * [How to sync fork with the authoritative repository](https://github.com/NOAA-EMC/global-workflow/wiki/Development-of-Global-Workflow#how-to-sync-fork-with-the-authoritative-repository)
 
