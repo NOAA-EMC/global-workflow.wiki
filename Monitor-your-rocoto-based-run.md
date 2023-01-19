@@ -58,7 +58,7 @@ Note 1: Terminal/window must be wide enough to display all experiment informatio
 
 Note 2: The viewer requires the full path to the database and xml files if you are not in your EXPDIR when you invoke it.
 
-https://vlab.ncep.noaa.gov/redmine/attachments/download/24069/rocoto_viewer_example.png
+![Rocoto Viewer](https://github.com/KateFriedman-NOAA/global-workflow/blob/develop_documentation/docs/fv3_rocoto_view.png)
 
 ### What the viewer shows:
 
