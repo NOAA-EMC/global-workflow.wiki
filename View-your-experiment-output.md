@@ -1,3 +1,7 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/view.html).
+
+<!--
+
 The output from your run will be found in the COMROT/ROTDIR you established. This is also where you placed your initial conditions. Within your COMROT you will have the following directory structure:
 
 ## free-forecast
@@ -35,3 +39,4 @@ drwxr-sr-x   4 Joe.Schmo stmp  4096 Oct 22 07:15 gfs.20190530
 drwxr-sr-x 120 Joe.Schmo stmp 12288 Oct 22 07:15 logs
 drwxr-sr-x  13 Joe.Schmo stmp  4096 Oct 22 07:07 vrfyarch
 ```
+-->
