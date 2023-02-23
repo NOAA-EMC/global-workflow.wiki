@@ -1,6 +1,4 @@
-# Global Workflow 
-
-View global-workflow documentation here: https://global-workflow.readthedocs.io/en/latest/
+## See global-workflow documentation here: https://global-workflow.readthedocs.io/en/latest/
 
 ## Code managers
 
