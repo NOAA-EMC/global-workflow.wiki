@@ -1,3 +1,5 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/clone.html).
+<!--
 This section will provide details on cloning and building the global-workflow on supported NOAA HPCs.
 
 ## Quick instructions
@@ -157,3 +159,5 @@ After running the checkout and build scripts run the link script:
 
 Examples:
 `> ./link_workflow.sh`
+
+-->
