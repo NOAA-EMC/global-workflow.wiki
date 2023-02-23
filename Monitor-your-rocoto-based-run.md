@@ -1,3 +1,6 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/monitor_rocoto.html).
+
+<!--
 Click here to view full rocoto documentation on GitHub:
 
 https://github.com/christopherwharrop/rocoto/wiki/documentation
@@ -94,3 +97,4 @@ Advanced features:
 * Rewind entire group or cycle
 ** Group - While group/metatask is collapsed (<) click “r” to rewind whole group/metatask.
 ** Cycle - Use up arrow to move selector up past the first task until the entire left column is highlighted. Click “r” and the entire cycle will be rewound.
+-->
