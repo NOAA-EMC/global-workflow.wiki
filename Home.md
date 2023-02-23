@@ -1,11 +1,11 @@
 ### See global-workflow documentation here: https://global-workflow.readthedocs.io/en/latest/
 
-### Code managers
+### Code managers:
 
 * Kate Friedman - @KateFriedman-NOAA / kate.friedman@noaa.gov
 * Walter Kolczynski - @WalterKolczynski-NOAA / walter.kolczynski@noaa.gov
 
-### Announcements
+### Announcements:
 
 General updates: NOAA employees and affiliates can join the gfs-announce distribution list to get updates on the GFS and global-workflow. Contact Kate Friedman (kate.friedman@noaa.gov) and Walter Kolczynski (walter.kolczynski@noaa.gov) to get added to the list or removed from it.
 
