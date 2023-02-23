@@ -1,3 +1,5 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/run.html).
+<!--
 **Sections:**
 
 * [Obtain restricted data access](https://github.com/NOAA-EMC/global-workflow/wiki/HPC-Settings-&-Help#restricted-data-access)
@@ -37,3 +39,4 @@
   * [free-forecast](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output#free-forecast)
   * [cycled](https://github.com/NOAA-EMC/global-workflow/wiki/View-your-experiment-output#cycled)
 * [Common errors, known issues, and their solutions](https://github.com/NOAA-EMC/global-workflow/wiki/Common-errors,-known-issues,-and-their-solutions)
+-->
