@@ -1,5 +1,7 @@
 ### See global-workflow documentation here: https://global-workflow.readthedocs.io/en/latest/
 
+Users running the current operations GFSv16 system, see the old wiki page links in the sidebar to the right.
+
 ### Code managers:
 
 * Kate Friedman - @KateFriedman-NOAA / kate.friedman@noaa.gov
