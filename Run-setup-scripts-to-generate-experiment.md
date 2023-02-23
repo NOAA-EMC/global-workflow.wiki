@@ -1,3 +1,7 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/setup.html).
+
+<!--
+
 To run the setup scripts, you need to make sure to have a copy of `python3` with `numpy` available. The easiest way to guarantee this is to load python from the [official hpc-stack installation](https://github.com/NOAA-EMC/hpc-stack/wiki/Official-Installations) for the machine you are on:
 
 Hera:
@@ -262,3 +266,5 @@ Example:
 ### 4) Resulting files from setup scripts
 
 You will now have a rocoto xml file in your EXPDIR ($PSLOT.xml) and a crontab file generated for your use. If you do not have a crontab file you may not have had the rocoto module loaded. To fix this: load a rocoto module and then rerun setup_xml.py script again. Cron is handled differently on WCOSS-Dell so follow different instructions for setting up your rocoto cron on Mars/Venus.
+
+-->
