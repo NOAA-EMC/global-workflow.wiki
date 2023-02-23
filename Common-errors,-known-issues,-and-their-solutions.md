@@ -1,3 +1,6 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/errors_faq.html).
+
+<!--
 * [Error: "ImportError" message when running setup script](https://github.com/NOAA-EMC/global-workflow/wiki/Common-errors,-known-issues,-and-their-solutions#error-importerror-message-when-running-setup-script)
 * [Error: curses default colors when running viewer](https://github.com/NOAA-EMC/global-workflow/wiki/Common-errors,-known-issues,-and-their-solutions#error-curses-default-colors-when-running-viewer)
 * [Issue: Directory name change for EnKF folder in COMROT](https://github.com/NOAA-EMC/global-workflow/wiki/Common-errors,-known-issues,-and-their-solutions#issue-directory-name-change-for-enkf-folder-in-comrot)
@@ -70,3 +73,4 @@ See above for output from failed command.
 ```
 $ git config --global ssh.variant ssh
 ```
+-->
