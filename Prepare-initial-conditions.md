@@ -1,3 +1,6 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/init.html).
+
+<!--
 Sections:
 
 * [Automated generation](https://github.com/NOAA-EMC/global-workflow/wiki/Prepare-initial-conditions#automated-generation)
@@ -288,3 +291,5 @@ Due to a recent change in the dycore, you may also need an additional offline st
 | 2016 Summer/Fall Part 2<br>(08/17//2016 ~ 11/30/2016) | fv3q2fy19retro4 | .../emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro4 |
 | 2015/2016 Winter/Spring<br>(11/25/2015 ~ 05/31/2016) | fv3q2fy19retro5 | .../emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro5 |
 | 2015 Summer/Fall<br>(5/03/2015 ~ 11/30/2015) | fv3q2fy19retro6 | .../emc.glopara/WCOSS_DELL_P3/Q2FY19/fv3q2fy19retro6|
+
+-->
