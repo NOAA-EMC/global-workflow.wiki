@@ -1,3 +1,7 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/start.html).
+
+<!--
+
 Make sure a rocoto module is loaded:
 `
 module load rocoto
@@ -48,3 +52,4 @@ Crontab uses following format:
 ```
 */5 * * * * /path/to/rocotorun -w /path/to/workflow/definition/file -d /path/to/workflow/database/file
 ```
+-->
