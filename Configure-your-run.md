@@ -1,3 +1,6 @@
+See [here](https://global-workflow.readthedocs.io/en/latest/configure.html).
+
+<!--
 The global-workflow configs contain default settings that match operations. Users wishing to run with different settings should adjust their $EXPDIR configs and then rerun the setup_workflow[_fcstonly].py script since some configuration settings/switches change the workflow/xml ("Adjusts XML" column value is "YES").
 
 | Switch | What | Default | Adjusts XML | More Details |
@@ -22,3 +25,4 @@ The global-workflow configs contain default settings that match operations. User
 | DO_METP | Run METplus jobs | YES | YES | One cycle spinup |
 | DO_VSDB | Run VSDB package | YES | NO | Retiring in GFSv17+ |
 | LOCALARCH | Archive to a local directory | NO | Possibly | Instead of archiving data to HPSS, archive to a local directory, specified by ATARDIR. If LOCALARCH=YES, then HPSSARCH must =NO. Changing HPSSARCH from YES to NO will adjust the XML. |
+-->
