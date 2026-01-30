@@ -2,6 +2,10 @@
 
 Users running the current operations GFSv16 system, see the old wiki page links in the sidebar to the right.
 
+### Technical Papers:
+
+* [Resource Configuration Comparison: CROW vs Global-Workflow](resource_configuration_comparison.pdf) - Comprehensive analysis of resource configuration approaches (PDF)
+
 ### Code managers:
 
 * David Huber - @DavidHuber-NOAA / david.huber@noaa.gov
